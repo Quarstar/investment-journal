@@ -162,4 +162,5 @@ Decision taken 14 Oct: Option G. The NBIS lines stand. **Amended 17 Oct, 10:32 (
 - **Circuit breaker (Wednesday 2 Dec close): not fired.** Book index ~86.6 vs 75; QQQ $666.26 vs $569.75.
 - **Caps at the 2 Dec close:** NVDA 27.1% (25%), NVDA + TSM 48.1% (45%), neocloud 19.6% incl. NBI3 (20%), cash 1.5% (10%).
 - **Sell ladder unchanged and not reached:** NVDA 2 @ $178, 2 @ $205; TSM @ $420 (size to confirm); NBIS 3 @ $150, 8 @ $212.
+- **08:50 UK, my figures:** the 3NVD units were sold at **~+2%** on their cost, and the half of NBI3 at **~+68%**. Both exits on strength, as decision 2 of 25 Nov asked. Remaining: 600 NBI3, 8 3NVD, 290 3SND (backstop: sell by Wed 16 Dec).
 
