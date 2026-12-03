@@ -156,3 +156,10 @@ Decision taken 14 Oct: Option G. The NBIS lines stand. **Amended 17 Oct, 10:32 (
 - **Drawdown plan:** QQQ first closed below the −15% line ($645.71) on **Thu 19 Nov** ($645.04). Tranche 1: recorded, **not funded** (no cash).
 - **Resting orders unchanged:** NVDA 2 @ $178, 2 @ $205; TSM @ $420 (size still to confirm); NBIS 3 @ $150, 8 @ $212. None reached: highest closes since 18 Nov were NVDA $165.05 and NBIS $97.80 (23 Nov).
 
+**Thu 3 Dec 2026 (the 2 Dec review, a day late): trades since 25 Nov, from the 08:37 UK screens (prices and dates to confirm).**
+- **Sold:** 550 of 1,150 NBI3 (3x Nebius) and 10 of 18 3NVD (3x NVIDIA). Left: 600 NBI3, 8 3NVD, 290 3SND. The 3x products are now ~2.4% of the book.
+- **Cash** ~1.5% across the accounts (10% floor). Revolut ISA cash fell by a small amount with no visible trade: to explain.
+- **Circuit breaker (Wednesday 2 Dec close): not fired.** Book index ~86.6 vs 75; QQQ $666.26 vs $569.75.
+- **Caps at the 2 Dec close:** NVDA 27.1% (25%), NVDA + TSM 48.1% (45%), neocloud 19.6% incl. NBI3 (20%), cash 1.5% (10%).
+- **Sell ladder unchanged and not reached:** NVDA 2 @ $178, 2 @ $205; TSM @ $420 (size to confirm); NBIS 3 @ $150, 8 @ $212.
+
