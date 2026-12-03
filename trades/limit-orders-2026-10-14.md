@@ -164,3 +164,9 @@ Decision taken 14 Oct: Option G. The NBIS lines stand. **Amended 17 Oct, 10:32 (
 - **Sell ladder unchanged and not reached:** NVDA 2 @ $178, 2 @ $205; TSM @ $420 (size to confirm); NBIS 3 @ $150, 8 @ $212.
 - **08:50 UK, my figures:** the 3NVD units were sold at **~+2%** on their cost, and the half of NBI3 at **~+68%**. Both exits on strength, as decision 2 of 25 Nov asked. Remaining: 600 NBI3, 8 3NVD, 290 3SND (backstop: sell by Wed 16 Dec).
 
+**Thu 3 Dec 2026, 16:25 UK: the Trading 212 history, and today's trades.**
+- **Corrections from the history (19 Nov–1 Dec):** NVDA +2.1 sh (19 Nov). **A deposit on 20 Nov** (details private): the 25 Nov index is corrected from ~79.6 to **~76.4**, so the breaker was ~1.4 points away, not ~4.6. **SanDisk bought and sold flat** (7.7 sh, 20 Nov, out within days). The 3x positions were built on 24 Nov (3NVD 18; 3SND 190 + 100; NBI3 300 + 350, then 250 + 250). NBIS +2 sh in T212 fits the remaining cash gap (date to confirm).
+- **ETP exits, realised on average cost:** 3NVD 10 units **+3%**; NBI3 550 **+44%** (the app's "+68%" figure differs from average cost); NBI3 150 today **+99%**; 3SND 40 today **+80%**. All 700 NBI3 sold: **+56%** on cost. Left: 450 NBI3, 250 3SND, 8 3NVD.
+- **Today:** **VUKG 4.5 of 8.5 units sold** (half the position), a small withdrawal (details private), and the two ETP sales above. Cash in T212 is ~3% of the book after these.
+- **Note on VUKG:** it was the only holding not tied to the AI trade. Raising cash from it rather than from NVDA (the 18 Nov rules' cap trim) leaves NVDA and NVDA + TSM over their caps and makes the book more concentrated, not less.
+
