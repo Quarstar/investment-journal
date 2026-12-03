@@ -1,10 +1,6 @@
 {
- "subtype": "success",
- "is_error": false,
- "turns": 41,
- "cost_usd": 0.9278416,
- "summary": "`weekly-reviews/drafts/2026-12-02.md` is written. The three most important things in it:\n1. The price date is 25 Nov, a week before the review date, and NVDA fell 14% then rose 31.5% inside four sessions. The draft asks you to refresh before deciding anything.\n2. QQQ is at $633.93, \u221216.55% from its high close. That is through the \u221215% line and 10.1% above the \u221225% circuit breaker. Every capture-zone flag says \"re-map needed\", and TSM, NBIS, VST and IREN are inside zones.\n3. Huang is back as CEO, so the \"Huang leaves\" kill line is moot, but the reported SEC accounting probe is open. The transit",
- "denied": 0,
- "draft": "weekly-reviews/drafts/2026-12-02.md",
+ "subtype": "dry_run",
+ "cost_usd": 0,
+ "draft": "weekly-reviews/drafts/2026-12-09.md",
  "validator": "clean"
 }
