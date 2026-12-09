@@ -170,3 +170,9 @@ Decision taken 14 Oct: Option G. The NBIS lines stand. **Amended 17 Oct, 10:32 (
 - **Today:** **VUKG 4.5 of 8.5 units sold** (half the position), a small withdrawal (details private), and the two ETP sales above. Cash in T212 is ~3% of the book after these.
 - **Note on VUKG:** it was the only holding not tied to the AI trade. Raising cash from it rather than from NVDA (the 18 Nov rules' cap trim) leaves NVDA and NVDA + TSM over their caps and makes the book more concentrated, not less.
 
+**Wed 9 Dec 2026: from the 11:18 UK screens and my messages.**
+- **3x NVIDIA added since 3 Dec** (8 → 30 units), below the cash floor. Overall the three 3x products are roughly break-even on everything put in and taken out.
+- **My plan (11:23):** sell **all three 3x products** (3x NVIDIA limit **800p**, i.e. NVDA ~$145; all three gone by **Wed 16 Dec** whatever the price) and **2 NVDA shares at $150**. "That's enough for now." Not yet confirmed as placed.
+- **Circuit breaker (9 Dec close): not fired.** Index ~79.3 (±0.5 on an unconfirmed cash figure); QQQ $653.69 vs $569.75.
+- **For new money from January:** TSM over NVDA within the 45% NVDA + TSM cap (my words: whichever chip company wins, TSM wins).
+
