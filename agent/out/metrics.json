@@ -1,11 +1,13 @@
 {
- "price_date": "2026-12-09",
- "weekly_row_added": "2026-12-04",
+ "price_date": "2026-12-18",
+ "weekly_row_added": "2026-12-18",
  "zones": {
   "VST": {
-   "last": 137.04,
+   "last": 139.86,
    "status": "inside the second ceiling",
-   "flags": [],
+   "flags": [
+    "2026-12-18 close 139.86 is above the first ceiling (131); a second Friday above steps the map up"
+   ],
    "testing": [
     115,
     122
@@ -15,20 +17,20 @@
      106,
      112
     ],
-    "from_last_pct": -18.3,
+    "from_last_pct": -19.9,
     "from_high_pct": -45.9,
     "fwd_pe": 10.7,
-    "p_touch_13w": 0.37
+    "p_touch_13w": 0.33
    },
    "zone2": {
     "band": [
      91,
      98
     ],
-    "from_last_pct": -28.5,
+    "from_last_pct": -29.9,
     "from_high_pct": -53.1,
     "fwd_pe": 9.2,
-    "p_touch_13w": 0.15
+    "p_touch_13w": 0.12
    },
    "ceiling1": [
     124,
@@ -38,14 +40,12 @@
     136,
     141
    ],
-   "fwd_pe_now": 13.4
+   "fwd_pe_now": 13.7
   },
   "NEE": {
-   "last": 84.91,
-   "status": "between the ceilings",
-   "flags": [
-    "two Friday closes above the first ceiling (84.4): step the map up"
-   ],
+   "last": 82.24,
+   "status": "between support and the first ceiling",
+   "flags": [],
    "testing": [
     81.9,
     82.1
@@ -55,20 +55,20 @@
      79.2,
      80.6
     ],
-    "from_last_pct": -5.1,
+    "from_last_pct": -2.0,
     "from_high_pct": -17.6,
     "fwd_pe": 19.5,
-    "p_touch_13w": 0.54
+    "p_touch_13w": 0.79
    },
    "zone2": {
     "band": [
      75.4,
      76.7
     ],
-    "from_last_pct": -9.7,
+    "from_last_pct": -6.7,
     "from_high_pct": -21.6,
     "fwd_pe": 18.6,
-    "p_touch_13w": 0.25
+    "p_touch_13w": 0.44
    },
    "ceiling1": [
     84.0,
@@ -78,14 +78,12 @@
     87.6,
     87.6
    ],
-   "fwd_pe_now": 20.8
+   "fwd_pe_now": 20.1
   },
   "NVDA": {
-   "last": 132.82,
-   "status": "inside Zone 1",
-   "flags": [
-    "2026-12-04 close 138.81 is below the testing band (141\u2013150): re-map needed"
-   ],
+   "last": 141.22,
+   "status": "testing support",
+   "flags": [],
    "testing": [
     141,
     150
@@ -95,20 +93,20 @@
      124.5,
      133
     ],
-    "from_last_pct": 0.1,
-    "from_high_pct": -47.1,
+    "from_last_pct": -5.8,
+    "from_high_pct": -45.0,
     "fwd_pe": 10.6,
-    "p_touch_13w": 1.0
+    "p_touch_13w": 0.77
    },
    "zone2": {
     "band": [
      99,
      115
     ],
-    "from_last_pct": -13.4,
-    "from_high_pct": -56.0,
+    "from_last_pct": -18.6,
+    "from_high_pct": -54.3,
     "fwd_pe": 8.8,
-    "p_touch_13w": 0.53
+    "p_touch_13w": 0.38
    },
    "ceiling1": [
     155,
@@ -118,11 +116,11 @@
     165,
     173
    ],
-   "fwd_pe_now": 10.9
+   "fwd_pe_now": 11.6
   },
   "TSM": {
-   "last": 341.43,
-   "status": "testing support",
+   "last": 355.06,
+   "status": "inside the first ceiling",
    "flags": [],
    "testing": [
     319,
@@ -133,20 +131,20 @@
      303,
      318
     ],
-    "from_last_pct": -6.9,
-    "from_high_pct": -36.3,
+    "from_last_pct": -10.4,
+    "from_high_pct": -34.3,
     "fwd_pe": 13.7,
-    "p_touch_13w": 0.68
+    "p_touch_13w": 0.54
    },
    "zone2": {
     "band": [
      263,
      288
     ],
-    "from_last_pct": -15.6,
-    "from_high_pct": -43.5,
+    "from_last_pct": -18.9,
+    "from_high_pct": -41.7,
     "fwd_pe": 12.2,
-    "p_touch_13w": 0.36
+    "p_touch_13w": 0.27
    },
    "ceiling1": [
     350,
@@ -156,13 +154,13 @@
     373,
     387
    ],
-   "fwd_pe_now": 15.1
+   "fwd_pe_now": 15.7
   },
   "GOOGL": {
-   "last": 282.54,
+   "last": 282.49,
    "status": "between the ceilings",
    "flags": [
-    "2026-12-04 close 285.39 is above the first ceiling (280); a second Friday above steps the map up"
+    "2026-12-18 close 282.49 is above the first ceiling (280); a second Friday above steps the map up"
    ],
    "testing": [
     255,
@@ -186,7 +184,7 @@
     "from_last_pct": -25.0,
     "from_high_pct": -48.6,
     "fwd_pe": 15.3,
-    "p_touch_13w": 0.12
+    "p_touch_13w": 0.11
    },
    "ceiling1": [
     271,
@@ -199,10 +197,10 @@
    "fwd_pe_now": 20.9
   },
   "UNP": {
-   "last": 293.05,
-   "status": "between the ceilings",
+   "last": 281.92,
+   "status": "between Zone 1 and support",
    "flags": [
-    "two Friday closes above the first ceiling (293): step the map up"
+    "2026-12-18 close 281.92 is below the testing band (285\u2013286): re-map needed"
    ],
    "testing": [
     285,
@@ -213,20 +211,20 @@
      272,
      278
     ],
-    "from_last_pct": -5.1,
+    "from_last_pct": -1.4,
     "from_high_pct": -11.3,
     "fwd_pe": 20.2,
-    "p_touch_13w": 0.6
+    "p_touch_13w": 0.86
    },
    "zone2": {
     "band": [
      262,
      270
     ],
-    "from_last_pct": -7.9,
+    "from_last_pct": -4.2,
     "from_high_pct": -14.2,
     "fwd_pe": 19.5,
-    "p_touch_13w": 0.44
+    "p_touch_13w": 0.67
    },
    "ceiling1": [
     289,
@@ -236,10 +234,10 @@
     306,
     314
    ],
-   "fwd_pe_now": 21.5
+   "fwd_pe_now": 20.7
   },
   "NU": {
-   "last": 13.03,
+   "last": 12.76,
    "status": "above Zone 1",
    "flags": [],
    "testing": [
@@ -251,20 +249,20 @@
      10.9,
      11.7
     ],
-    "from_last_pct": -10.2,
+    "from_last_pct": -8.3,
     "from_high_pct": -37.4,
     "fwd_pe": 11.8,
-    "p_touch_13w": 0.67
+    "p_touch_13w": 0.73
    },
    "zone2": {
     "band": [
      9.5,
      10.3
     ],
-    "from_last_pct": -21.0,
+    "from_last_pct": -19.3,
     "from_high_pct": -45.1,
     "fwd_pe": 10.4,
-    "p_touch_13w": 0.37
+    "p_touch_13w": 0.41
    },
    "ceiling1": [
     14.2,
@@ -274,10 +272,10 @@
     15.6,
     16.2
    ],
-   "fwd_pe_now": 13.6
+   "fwd_pe_now": 13.3
   },
   "MCD": {
-   "last": 282.3,
+   "last": 282.6,
    "status": "between support and the first ceiling",
    "flags": [],
    "testing": [
@@ -289,20 +287,20 @@
      263.5,
      271
     ],
-    "from_last_pct": -4.0,
+    "from_last_pct": -4.1,
     "from_high_pct": -21.6,
     "fwd_pe": 20.2,
-    "p_touch_13w": 0.62
+    "p_touch_13w": 0.61
    },
    "zone2": {
     "band": [
      242,
      250
     ],
-    "from_last_pct": -11.4,
+    "from_last_pct": -11.5,
     "from_high_pct": -27.9,
     "fwd_pe": 18.6,
-    "p_touch_13w": 0.17
+    "p_touch_13w": 0.16
    },
    "ceiling1": [
     283.5,
@@ -315,10 +313,10 @@
    "fwd_pe_now": 21.3
   },
   "NBIS": {
-   "last": 100.11,
-   "status": "between the ceilings",
+   "last": 106.17,
+   "status": "inside the second ceiling",
    "flags": [
-    "2026-12-04 close 101.65 is above the first ceiling (100); a second Friday above steps the map up"
+    "2026-12-18 close 106.17 is above the first ceiling (100); a second Friday above steps the map up"
    ],
    "testing": [
     75.6,
@@ -329,20 +327,20 @@
      58,
      70
     ],
-    "from_last_pct": -30.1,
+    "from_last_pct": -34.1,
     "from_high_pct": -78.7,
     "fwd_pe": null,
-    "p_touch_13w": 0.52
+    "p_touch_13w": 0.46
    },
    "zone2": {
     "band": [
      34,
      52
     ],
-    "from_last_pct": -48.1,
+    "from_last_pct": -51.0,
     "from_high_pct": -85.7,
     "fwd_pe": null,
-    "p_touch_13w": 0.24
+    "p_touch_13w": 0.19
    },
    "ceiling1": [
     95,
@@ -355,8 +353,8 @@
    "fwd_pe_now": null
   },
   "AMD": {
-   "last": 437.85,
-   "status": "between Zone 1 and Zone 2",
+   "last": 512.84,
+   "status": "above Zone 1",
    "flags": [],
    "testing": [
     null,
@@ -367,20 +365,20 @@
      451,
      488
     ],
-    "from_last_pct": 11.5,
-    "from_high_pct": -28.7,
+    "from_last_pct": -4.8,
+    "from_high_pct": -25.9,
     "fwd_pe": 42.0,
-    "p_touch_13w": 1.0
+    "p_touch_13w": 0.86
    },
    "zone2": {
     "band": [
      383,
      408
     ],
-    "from_last_pct": -6.8,
-    "from_high_pct": -39.9,
+    "from_last_pct": -20.4,
+    "from_high_pct": -37.6,
     "fwd_pe": 35.4,
-    "p_touch_13w": 0.81
+    "p_touch_13w": 0.52
    },
    "ceiling1": [
     606,
@@ -390,13 +388,13 @@
     648,
     658.5
    ],
-   "fwd_pe_now": 39.2
+   "fwd_pe_now": 45.9
   },
   "CEG": {
-   "last": 242.32,
-   "status": "inside Zone 1",
+   "last": 273.67,
+   "status": "between the ceilings",
    "flags": [
-    "2026-12-04 close 248.05 is below the testing band (250\u2013256): re-map needed"
+    "2026-12-18 close 273.67 is above the first ceiling (271); a second Friday above steps the map up"
    ],
    "testing": [
     250,
@@ -407,20 +405,20 @@
      242,
      250
     ],
-    "from_last_pct": 3.2,
+    "from_last_pct": -8.6,
     "from_high_pct": -36.8,
     "fwd_pe": 19.9,
-    "p_touch_13w": 1.0
+    "p_touch_13w": 0.69
    },
    "zone2": {
     "band": [
      206,
      222
     ],
-    "from_last_pct": -8.4,
+    "from_last_pct": -18.9,
     "from_high_pct": -45.0,
     "fwd_pe": 17.3,
-    "p_touch_13w": 0.7
+    "p_touch_13w": 0.4
    },
    "ceiling1": [
     264,
@@ -430,12 +428,14 @@
     286,
     301
    ],
-   "fwd_pe_now": 19.6
+   "fwd_pe_now": 22.1
   },
   "MU": {
-   "last": 739.08,
-   "status": "inside the first ceiling",
-   "flags": [],
+   "last": 806.37,
+   "status": "inside the second ceiling",
+   "flags": [
+    "2026-12-18 close 806.37 is above the first ceiling (784); a second Friday above steps the map up"
+   ],
    "testing": [
     650,
     690
@@ -445,20 +445,20 @@
      567,
      634
     ],
-    "from_last_pct": -14.2,
+    "from_last_pct": -21.4,
     "from_high_pct": -47.0,
     "fwd_pe": 3.6,
-    "p_touch_13w": 0.71
+    "p_touch_13w": 0.56
    },
    "zone2": {
     "band": [
      417,
      484
     ],
-    "from_last_pct": -34.5,
+    "from_last_pct": -40.0,
     "from_high_pct": -60.3,
     "fwd_pe": 2.7,
-    "p_touch_13w": 0.32
+    "p_touch_13w": 0.23
    },
    "ceiling1": [
     734,
@@ -468,11 +468,11 @@
     800,
     845
    ],
-   "fwd_pe_now": 4.4
+   "fwd_pe_now": 4.8
   },
   "TLN": {
-   "last": 378.56,
-   "status": "inside the second ceiling",
+   "last": 409.15,
+   "status": "above the second ceiling",
    "flags": [
     "two Friday closes above the first ceiling (356): step the map up"
    ],
@@ -485,20 +485,20 @@
      302,
      321
     ],
-    "from_last_pct": -15.2,
+    "from_last_pct": -21.5,
     "from_high_pct": -28.6,
     "fwd_pe": 10.4,
-    "p_touch_13w": 0.53
+    "p_touch_13w": 0.36
    },
    "zone2": {
     "band": [
      283,
      297
     ],
-    "from_last_pct": -21.5,
+    "from_last_pct": -27.4,
     "from_high_pct": -33.5,
     "fwd_pe": 9.7,
-    "p_touch_13w": 0.36
+    "p_touch_13w": 0.23
    },
    "ceiling1": [
     349,
@@ -508,12 +508,14 @@
     374,
     391
    ],
-   "fwd_pe_now": 12.7
+   "fwd_pe_now": 13.7
   },
   "AVGO": {
-   "last": 316.37,
-   "status": "inside Zone 1",
-   "flags": [],
+   "last": 391.05,
+   "status": "above the second ceiling",
+   "flags": [
+    "two Friday closes above the first ceiling (343): step the map up"
+   ],
    "testing": [
     null,
     null
@@ -523,20 +525,20 @@
      314,
      325
     ],
-    "from_last_pct": 2.7,
+    "from_last_pct": -16.9,
     "from_high_pct": -28.5,
     "fwd_pe": 18.3,
-    "p_touch_13w": 1.0
+    "p_touch_13w": 0.48
    },
    "zone2": {
     "band": [
      295,
      306
     ],
-    "from_last_pct": -3.3,
+    "from_last_pct": -21.7,
     "from_high_pct": -32.7,
     "fwd_pe": 17.2,
-    "p_touch_13w": 0.86
+    "p_touch_13w": 0.35
    },
    "ceiling1": [
     336,
@@ -546,12 +548,14 @@
     357,
     368
    ],
-   "fwd_pe_now": 18.1
+   "fwd_pe_now": 22.4
   },
   "QQQ": {
-   "last": 653.69,
-   "status": "inside the first ceiling",
-   "flags": [],
+   "last": 677.9,
+   "status": "between the ceilings",
+   "flags": [
+    "2026-12-18 close 677.9 is above the first ceiling (665); a second Friday above steps the map up"
+   ],
    "testing": [
     604,
     622
@@ -561,20 +565,20 @@
      562,
      596
     ],
-    "from_last_pct": -8.8,
-    "from_high_pct": -24.1,
+    "from_last_pct": -12.1,
+    "from_high_pct": -23.1,
     "fwd_pe": null,
-    "p_touch_13w": 0.39
+    "p_touch_13w": 0.25
    },
    "zone2": {
     "band": [
      520,
      551
     ],
-    "from_last_pct": -15.7,
-    "from_high_pct": -29.8,
+    "from_last_pct": -18.7,
+    "from_high_pct": -28.9,
     "fwd_pe": null,
-    "p_touch_13w": 0.13
+    "p_touch_13w": 0.06
    },
    "ceiling1": [
     645,
@@ -587,8 +591,8 @@
    "fwd_pe_now": null
   },
   "IREN": {
-   "last": 14.29,
-   "status": "between support and the first ceiling",
+   "last": 14.18,
+   "status": "testing support",
    "flags": [],
    "testing": [
     11.5,
@@ -599,20 +603,20 @@
      8.7,
      11.1
     ],
-    "from_last_pct": -22.3,
+    "from_last_pct": -21.7,
     "from_high_pct": -87.1,
     "fwd_pe": null,
-    "p_touch_13w": 0.69
+    "p_touch_13w": 0.7
    },
    "zone2": {
     "band": [
      4.7,
      7.2
     ],
-    "from_last_pct": -49.6,
+    "from_last_pct": -49.2,
     "from_high_pct": -92.3,
     "fwd_pe": null,
-    "p_touch_13w": 0.28
+    "p_touch_13w": 0.29
    },
    "ceiling1": [
     15.0,
@@ -625,9 +629,11 @@
    "fwd_pe_now": null
   },
   "APLD": {
-   "last": 13.05,
+   "last": 12.27,
    "status": "inside Zone 1",
-   "flags": [],
+   "flags": [
+    "2026-12-18 close 12.27 is below the testing band (13.1\u201314.3): re-map needed"
+   ],
    "testing": [
     13.1,
     14.3
@@ -637,7 +643,7 @@
      11.5,
      13.1
     ],
-    "from_last_pct": 0.4,
+    "from_last_pct": 6.8,
     "from_high_pct": -60.6,
     "fwd_pe": null,
     "p_touch_13w": 1.0
@@ -647,10 +653,10 @@
      8.7,
      10.5
     ],
-    "from_last_pct": -19.5,
+    "from_last_pct": -14.4,
     "from_high_pct": -69.2,
     "fwd_pe": null,
-    "p_touch_13w": 0.64
+    "p_touch_13w": 0.76
    },
    "ceiling1": [
     15.5,
@@ -663,10 +669,10 @@
    "fwd_pe_now": null
   },
   "SOFI": {
-   "last": 13.33,
+   "last": 13.13,
    "status": "inside Zone 1",
    "flags": [
-    "2026-12-04 close 12.94 is below the testing band (13.86\u201314.6): re-map needed"
+    "2026-12-18 close 13.13 is below the testing band (13.86\u201314.6): re-map needed"
    ],
    "testing": [
     13.86,
@@ -677,7 +683,7 @@
      12.7,
      13.5
     ],
-    "from_last_pct": 1.3,
+    "from_last_pct": 2.8,
     "from_high_pct": -60.0,
     "fwd_pe": null,
     "p_touch_13w": 1.0
@@ -687,10 +693,10 @@
      11.1,
      11.9
     ],
-    "from_last_pct": -10.7,
+    "from_last_pct": -9.4,
     "from_high_pct": -64.9,
     "fwd_pe": null,
-    "p_touch_13w": 0.66
+    "p_touch_13w": 0.69
    },
    "ceiling1": [
     15.25,
@@ -703,8 +709,8 @@
    "fwd_pe_now": null
   },
   "V": {
-   "last": 439.72,
-   "status": "inside the first ceiling",
+   "last": 428.21,
+   "status": "between support and the first ceiling",
    "flags": [],
    "testing": [
     407,
@@ -715,20 +721,20 @@
      394,
      402
     ],
-    "from_last_pct": -8.6,
+    "from_last_pct": -6.1,
     "from_high_pct": -10.0,
     "fwd_pe": 27.3,
-    "p_touch_13w": 0.37
+    "p_touch_13w": 0.52
    },
    "zone2": {
     "band": [
      375.3,
      382.7
     ],
-    "from_last_pct": -13.0,
+    "from_last_pct": -10.6,
     "from_high_pct": -14.3,
     "fwd_pe": 26.0,
-    "p_touch_13w": 0.17
+    "p_touch_13w": 0.27
    },
    "ceiling1": [
     436,
@@ -738,14 +744,14 @@
     442.2,
     442.2
    ],
-   "fwd_pe_now": 30.2
+   "fwd_pe_now": 29.4
   }
  },
- "ranking_table": "| # | Name | Price | Upside to target | Vol | Downside dev. | Sharpe | Sortino | Reward\u00f7risk (5th pct 26w) | Fwd P/E | PEG | Avg rank |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | NVDA | 132.82 | +91% (capped from +147%) | 47% | 37% | 1.83 (1) | 2.34 (1) | 3.73 (1) | 10.9 | 0.09 (2) | 1.2 |\n| 2 | TSM | 341.43 | +69% | 38% | 29% | 1.68 (2) | 2.20 (2) | 2.79 (2) | 15.1 | 0.28 (6) | 3.0 |\n| 3 | AVGO | 316.37 | +68% | 48% | 33% | 1.30 (4) | 1.91 (3) | 2.10 (3) | 18.1 | 0.18 (3) | 3.2 |\n| 4 | GOOGL | 282.54 | +52% | 36% | 25% | 1.30 (3) | 1.87 (4) | 1.74 (5) | 20.9 | 0.19 (4) | 4.0 |\n| 5 | MU | 739.08 | +91% (capped from +111%) | 80% | 53% | 1.08 (5) | 1.63 (5) | 1.72 (6) | 4.4 | 0.00 (1) | 4.2 |\n| 6 | NU | 13.03 | +44% | 52% | 41% | 0.75 (7) | 0.95 (8) | 1.27 (7) | 13.6 | 0.24 (5) | 6.8 |\n| 7 | VST | 137.04 | +53% | 45% | 34% | 1.07 (6) | 1.44 (6) | 2.02 (4) | 13.4 | n/a | 6.8 |\n| 8 | CEG | 242.32 | +41% | 49% | 38% | 0.73 (8) | 0.96 (7) | 1.21 (8) | 19.6 | 1.29 (9) | 8.0 |\n| 9 | AMD | 437.85 | +45% | 67% | 44% | 0.60 (9) | 0.91 (9) | 0.87 (9) | 39.2 | 0.31 (7) | 8.5 |\n| 10 | NEE | 84.91 | +14% | 18% | 13% | 0.50 (10) | 0.70 (10) | 0.77 (10) | 20.8 | 0.36 (8) | 9.5 |\n| 11 | UNP | 293.05 | +12% | 22% | 14% | 0.32 (11) | 0.50 (11) | 0.56 (12) | 21.5 | 3.77 (10) | 11.0 |\n| 12 | TLN | 378.56 | +22% | 53% | 37% | 0.31 (12) | 0.45 (12) | 0.61 (11) | 12.7 | n/a | 11.7 |\n| 13 | MCD | 282.30 | +4% | 18% | 13% | -0.08 (13) | -0.11 (13) | 0.19 (13) | 21.3 | 4.53 (11) | 12.5 |\n",
+ "ranking_table": "| # | Name | Price | Upside to target | Vol | Downside dev. | Sharpe | Sortino | Reward\u00f7risk (5th pct 26w) | Fwd P/E | PEG | Avg rank |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | NVDA | 141.22 | +72% (capped from +133%) | 46% | 36% | 1.44 (2) | 1.84 (3) | 2.95 (1) | 11.6 | 0.09 (2) | 2.0 |\n| 2 | TSM | 355.06 | +63% | 38% | 29% | 1.53 (1) | 1.99 (1) | 2.53 (2) | 15.7 | 0.29 (6) | 2.5 |\n| 3 | GOOGL | 282.49 | +52% | 36% | 25% | 1.31 (3) | 1.88 (2) | 1.74 (4) | 20.9 | 0.19 (3) | 3.0 |\n| 4 | MU | 806.37 | +72% (capped from +94%) | 79% | 52% | 0.84 (5) | 1.28 (5) | 1.36 (5) | 4.8 | 0.01 (1) | 4.0 |\n| 5 | NU | 12.76 | +47% | 52% | 41% | 0.81 (6) | 1.03 (6) | 1.36 (6) | 13.3 | 0.23 (5) | 5.8 |\n| 6 | AVGO | 391.05 | +36% | 52% | 33% | 0.59 (8) | 0.94 (7) | 1.11 (7) | 22.4 | 0.22 (4) | 6.5 |\n| 7 | VST | 139.86 | +50% | 46% | 33% | 1.00 (4) | 1.36 (4) | 1.90 (3) | 13.7 | n/a | 6.5 |\n| 8 | NEE | 82.24 | +18% | 19% | 14% | 0.68 (7) | 0.91 (8) | 0.96 (8) | 20.1 | 0.35 (7) | 7.5 |\n| 9 | UNP | 281.92 | +16% | 23% | 15% | 0.50 (9) | 0.74 (9) | 0.77 (9) | 20.7 | 3.63 (10) | 9.2 |\n| 10 | CEG | 273.67 | +25% | 50% | 37% | 0.40 (10) | 0.53 (10) | 0.73 (10) | 22.1 | 1.45 (9) | 9.8 |\n| 11 | AMD | 512.84 | +24% | 68% | 44% | 0.28 (11) | 0.44 (11) | 0.46 (11) | 45.9 | 0.36 (8) | 10.2 |\n| 12 | TLN | 409.15 | +13% | 53% | 37% | 0.14 (12) | 0.21 (12) | 0.35 (12) | 13.7 | n/a | 12.0 |\n| 13 | MCD | 282.60 | +3% | 18% | 13% | -0.09 (13) | -0.12 (13) | 0.19 (13) | 21.3 | 4.53 (11) | 12.5 |\n",
  "drawdown": {
-  "qqq": 653.69,
+  "qqq": 677.9,
   "high": 759.66,
-  "from_high_pct": -13.95,
+  "from_high_pct": -10.76,
   "lines": {
    "-10%": 683.69,
    "-15%": 645.71,
@@ -754,377 +760,409 @@
   }
  },
  "vst_ceg_ratio": {
-  "value": 0.566,
+  "value": 0.511,
   "band": "above 0.62 favours CEG, below 0.48 favours VST"
  },
  "rotation": {
   "legs": {
    "RSP": {
     "from": [
-     "2026-11-11",
-     222.65
+     "2026-11-20",
+     207.44
     ],
     "to": [
-     "2026-12-09",
-     218.26
+     "2026-12-18",
+     215.04
     ],
-    "return_pct": -1.97
+    "return_pct": 3.66
    },
    "QQQ": {
     "from": [
-     "2026-11-11",
-     690.38
+     "2026-11-20",
+     608.45
     ],
     "to": [
-     "2026-12-09",
-     653.69
+     "2026-12-18",
+     677.9
     ],
-    "return_pct": -5.31
+    "return_pct": 11.41
    },
    "XLP": {
     "from": [
-     "2026-11-11",
-     91.45
+     "2026-11-20",
+     90.46
     ],
     "to": [
-     "2026-12-09",
-     91.39
+     "2026-12-18",
+     89.14
     ],
-    "return_pct": -0.07
+    "return_pct": -1.46
    },
    "XLY": {
     "from": [
-     "2026-11-11",
-     120.99
+     "2026-11-20",
+     112.46
     ],
     "to": [
-     "2026-12-09",
-     116.71
+     "2026-12-18",
+     117.67
     ],
-    "return_pct": -3.54
+    "return_pct": 4.63
    },
    "XLK": {
     "from": [
-     "2026-11-11",
-     174.36
+     "2026-11-20",
+     149.01
     ],
     "to": [
-     "2026-12-09",
-     160.87
+     "2026-12-18",
+     168.27
     ],
-    "return_pct": -7.74
+    "return_pct": 12.93
    }
   },
-  "rsp_minus_qqq": 3.34,
-  "xlp_minus_xlk": 7.67,
-  "xly_minus_xlk": 4.2,
-  "this_week_passes": true,
+  "rsp_minus_qqq": -7.75,
+  "xlp_minus_xlk": -14.39,
+  "xly_minus_xlk": -8.3,
+  "this_week_passes": false,
   "note": "the gauge confirms after three passing reviews in a row; the count lives in the checklist"
  },
  "week_change_pct": {
   "NBIS": {
-   "close": 100.11,
+   "close": 106.17,
    "prev": [
-    "2026-12-02",
-    102.32
+    "2026-12-11",
+    84.29
    ],
-   "change_pct": -2.16
+   "change_pct": 25.96
   },
   "VST": {
-   "close": 137.04,
+   "close": 139.86,
    "prev": [
-    "2026-12-02",
-    134.14
+    "2026-12-11",
+    125.45
    ],
-   "change_pct": 2.16
+   "change_pct": 11.49
   },
   "NVDA": {
-   "close": 132.82,
+   "close": 141.22,
    "prev": [
-    "2026-12-02",
-    151.72
+    "2026-12-11",
+    127.53
    ],
-   "change_pct": -12.46
+   "change_pct": 10.73
   },
   "TSM": {
-   "close": 341.43,
+   "close": 355.06,
    "prev": [
-    "2026-12-02",
-    370.61
+    "2026-12-11",
+    330.97
    ],
-   "change_pct": -7.87
+   "change_pct": 7.28
   },
   "NEE": {
-   "close": 84.91,
+   "close": 82.24,
    "prev": [
-    "2026-12-02",
-    87.47
+    "2026-12-11",
+    80.04
    ],
-   "change_pct": -2.93
+   "change_pct": 2.75
   },
   "MP": {
-   "close": 38.73,
+   "close": 35.11,
    "prev": [
-    "2026-12-02",
-    40.7
+    "2026-12-11",
+    35.23
    ],
-   "change_pct": -4.84
+   "change_pct": -0.34
   },
   "IONQ": {
-   "close": 32.17,
+   "close": 36.72,
    "prev": [
-    "2026-12-02",
-    28.79
+    "2026-12-11",
+    29.0
    ],
-   "change_pct": 11.74
+   "change_pct": 26.62
   },
   "IREN": {
-   "close": 14.29,
+   "close": 14.18,
    "prev": [
-    "2026-12-02",
-    16.26
+    "2026-12-11",
+    12.06
    ],
-   "change_pct": -12.12
+   "change_pct": 17.58
   },
   "GOOGL": {
-   "close": 282.54,
+   "close": 282.49,
    "prev": [
-    "2026-12-02",
-    291.63
+    "2026-12-11",
+    268.85
    ],
-   "change_pct": -3.12
+   "change_pct": 5.07
   },
   "BOTJ": {
-   "close": 22.49,
+   "close": 22.19,
    "prev": [
-    "2026-12-02",
-    25.01
+    "2026-12-11",
+    22.2
    ],
-   "change_pct": -10.08
+   "change_pct": -0.05
   },
   "UNP": {
-   "close": 293.05,
+   "close": 281.92,
    "prev": [
-    "2026-12-02",
-    303.54
+    "2026-12-11",
+    286.6
    ],
-   "change_pct": -3.46
+   "change_pct": -1.63
   },
   "V": {
-   "close": 439.72,
+   "close": 428.21,
    "prev": [
-    "2026-12-02",
-    433.11
+    "2026-12-11",
+    429.4
    ],
-   "change_pct": 1.53
+   "change_pct": -0.28
   },
   "SOFI": {
-   "close": 13.33,
+   "close": 13.13,
    "prev": [
-    "2026-12-02",
-    13.78
+    "2026-12-11",
+    12.74
    ],
-   "change_pct": -3.27
+   "change_pct": 3.06
   },
   "MCD": {
-   "close": 282.3,
+   "close": 282.6,
    "prev": [
-    "2026-12-02",
-    278.6
+    "2026-12-11",
+    283.78
    ],
-   "change_pct": 1.33
+   "change_pct": -0.42
   },
   "NU": {
-   "close": 13.03,
+   "close": 12.76,
    "prev": [
-    "2026-12-02",
-    12.5
+    "2026-12-11",
+    12.62
    ],
-   "change_pct": 4.24
+   "change_pct": 1.11
   },
   "AVGO": {
-   "close": 316.37,
+   "close": 391.05,
    "prev": [
-    "2026-12-02",
-    340.36
+    "2026-12-11",
+    350.8
    ],
-   "change_pct": -7.05
+   "change_pct": 11.47
   },
   "AMD": {
-   "close": 437.85,
+   "close": 512.84,
    "prev": [
-    "2026-12-02",
-    457.75
+    "2026-12-11",
+    420.28
+   ],
+   "change_pct": 22.02
+  },
+  "MU": {
+   "close": 806.37,
+   "prev": [
+    "2026-12-11",
+    756.75
+   ],
+   "change_pct": 6.56
+  },
+  "TLN": {
+   "close": 409.15,
+   "prev": [
+    "2026-12-11",
+    360.81
+   ],
+   "change_pct": 13.4
+  },
+  "APLD": {
+   "close": 12.27,
+   "prev": [
+    "2026-12-11",
+    10.66
+   ],
+   "change_pct": 15.1
+  },
+  "BWXT": {
+   "close": 136.01,
+   "prev": [
+    "2026-12-11",
+    125.85
+   ],
+   "change_pct": 8.07
+  },
+  "RBLX": {
+   "close": 71.85,
+   "prev": [
+    "2026-12-11",
+    71.58
+   ],
+   "change_pct": 0.38
+  },
+  "SPCX": {
+   "close": 154.0,
+   "prev": [
+    "2026-12-11",
+    144.76
+   ],
+   "change_pct": 6.38
+  },
+  "ARM": {
+   "close": 195.25,
+   "prev": [
+    "2026-12-11",
+    156.95
+   ],
+   "change_pct": 24.4
+  },
+  "CEG": {
+   "close": 273.67,
+   "prev": [
+    "2026-12-11",
+    225.93
+   ],
+   "change_pct": 21.13
+  },
+  "AVAV": {
+   "close": 137.33,
+   "prev": [
+    "2026-12-11",
+    135.82
+   ],
+   "change_pct": 1.11
+  },
+  "UBER": {
+   "close": 59.83,
+   "prev": [
+    "2026-12-11",
+    60.37
+   ],
+   "change_pct": -0.89
+  },
+  "NFLX": {
+   "close": 61.53,
+   "prev": [
+    "2026-12-11",
+    61.89
+   ],
+   "change_pct": -0.58
+  },
+  "LLY": {
+   "close": 1315.0,
+   "prev": [
+    "2026-12-11",
+    1374.86
    ],
    "change_pct": -4.35
   },
-  "MU": {
-   "close": 739.08,
-   "prev": [
-    "2026-12-02",
-    719.51
-   ],
-   "change_pct": 2.72
-  },
-  "TLN": {
-   "close": 378.56,
-   "prev": [
-    "2026-12-02",
-    385.77
-   ],
-   "change_pct": -1.87
-  },
-  "APLD": {
-   "close": 13.05,
-   "prev": [
-    "2026-12-02",
-    15.69
-   ],
-   "change_pct": -16.83
-  },
-  "BWXT": {
-   "close": 135.13,
-   "prev": [
-    "2026-12-02",
-    126.69
-   ],
-   "change_pct": 6.66
-  },
-  "RBLX": {
-   "close": 70.04,
-   "prev": [
-    "2026-12-02",
-    57.97
-   ],
-   "change_pct": 20.82
-  },
-  "SPCX": {
-   "close": 137.98,
-   "prev": [
-    "2026-12-02",
-    139.87
-   ],
-   "change_pct": -1.35
-  },
-  "ARM": {
-   "close": 161.14,
-   "prev": [
-    "2026-12-02",
-    173.82
-   ],
-   "change_pct": -7.29
-  },
-  "CEG": {
-   "close": 242.32,
-   "prev": [
-    "2026-12-02",
-    261.14
-   ],
-   "change_pct": -7.21
-  },
-  "AVAV": {
-   "close": 140.05,
-   "prev": [
-    "2026-12-02",
-    103.71
-   ],
-   "change_pct": 35.04
-  },
-  "UBER": {
-   "close": 61.57,
-   "prev": [
-    "2026-12-02",
-    66.13
-   ],
-   "change_pct": -6.9
-  },
-  "NFLX": {
-   "close": 59.94,
-   "prev": [
-    "2026-12-02",
-    60.2
-   ],
-   "change_pct": -0.43
-  },
-  "LLY": {
-   "close": 1407.56,
-   "prev": [
-    "2026-12-02",
-    1410.55
-   ],
-   "change_pct": -0.21
-  },
   "QQQ": {
-   "close": 653.69,
+   "close": 677.9,
    "prev": [
-    "2026-12-02",
-    666.26
+    "2026-12-11",
+    640.57
    ],
-   "change_pct": -1.89
+   "change_pct": 5.83
   },
   "RSP": {
-   "close": 218.26,
+   "close": 215.04,
    "prev": [
-    "2026-12-02",
-    219.62
+    "2026-12-11",
+    211.91
    ],
-   "change_pct": -0.62
+   "change_pct": 1.48
   },
   "XLP": {
-   "close": 91.39,
+   "close": 89.14,
    "prev": [
-    "2026-12-02",
-    91.67
+    "2026-12-11",
+    89.28
    ],
-   "change_pct": -0.31
+   "change_pct": -0.16
   },
   "XLY": {
-   "close": 116.71,
+   "close": 117.67,
    "prev": [
-    "2026-12-02",
-    121.36
+    "2026-12-11",
+    115.27
    ],
-   "change_pct": -3.83
+   "change_pct": 2.08
   },
   "XLK": {
-   "close": 160.87,
+   "close": 168.27,
    "prev": [
-    "2026-12-02",
-    164.07
+    "2026-12-11",
+    156.07
    ],
-   "change_pct": -1.95
+   "change_pct": 7.82
   },
   "XLV": {
-   "close": 183.81,
+   "close": 178.04,
    "prev": [
-    "2026-12-02",
-    183.84
+    "2026-12-11",
+    179.46
    ],
-   "change_pct": -0.02
+   "change_pct": -0.79
   },
   "MRVL": {
-   "close": 153.88,
+   "close": 175.2,
    "prev": [
-    "2026-12-02",
-    153.92
+    "2026-12-11",
+    148.86
    ],
-   "change_pct": -0.03
+   "change_pct": 17.69
   },
   "GEV": {
-   "close": 741.49,
+   "close": 817.66,
    "prev": [
-    "2026-12-02",
-    819.28
+    "2026-12-11",
+    684.93
    ],
-   "change_pct": -9.49
+   "change_pct": 19.38
   },
   "BESI.AS": {
-   "close": 135.1,
+   "close": 145.8,
    "prev": [
-    "2026-12-02",
-    144.8
+    "2026-12-11",
+    136.2
    ],
-   "change_pct": -6.7
+   "change_pct": 7.05
+  },
+  "^TNX": {
+   "close": 4.98,
+   "prev": [
+    "2026-12-11",
+    4.88
+   ],
+   "change_pct": 2.05
+  },
+  "CL=F": {
+   "close": 81.06,
+   "prev": [
+    "2026-12-11",
+    77.2
+   ],
+   "change_pct": 5.0
+  },
+  "BZ=F": {
+   "close": 88.29,
+   "prev": [
+    "2026-12-11",
+    84.77
+   ],
+   "change_pct": 4.15
+  },
+  "SMH": {
+   "close": 470.61,
+   "prev": [
+    "2026-12-11",
+    427.03
+   ],
+   "change_pct": 10.21
   }
  }
 }
