@@ -13,6 +13,7 @@ Usage:
   python agent/prices.py --offline       # no network: summarise what's already in the CSVs (for testing)
 """
 from __future__ import annotations
+import urllib.parse
 
 import csv
 import datetime as dt
@@ -79,7 +80,7 @@ def cross_check(primary_close: float, check_close: float | None, max_gap_pct: fl
 # ---------- fetch ----------
 
 def fetch_yahoo(symbol: str, rng: str) -> tuple[list[dict], dict]:
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range={rng}&interval=1d&includePrePost=false"
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range={rng}&interval=1d&includePrePost=false"
     return parse_yahoo(_get(url))
 
 

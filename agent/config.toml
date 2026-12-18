@@ -24,6 +24,8 @@ us = [
   "QQQ", "RSP", "XLP", "XLY", "XLK", "XLV",
   # next-bottleneck shortlist (18 Nov 2026, plans/next-bottleneck.md); BESI.AS is Amsterdam, quoted in EUR, kept last
   "MRVL", "GEV", "BESI.AS",
+  # macro: 10-year yield (^TNX, in %), WTI and Brent crude, the chip ETF (added 18 Dec 2026)
+  "^TNX", "CL=F", "BZ=F", "SMH",
 ]
 # London ETFs: reported in the draft, not written to the repo's CSVs (their units differ by source).
 # Yahoo quotes them in GBp (pence): XLVP at 68,740 GBp is £687.40 a share, not mis-scaled.
