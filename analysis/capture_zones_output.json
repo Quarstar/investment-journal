@@ -2,60 +2,76 @@
  "VST": {
   "ticker": "VST",
   "testing_now": {
+   "level": 146.63,
+   "strength": 2,
+   "sources": [
+    "40-week average",
+    "weekly swing close 2026-03-20"
+   ]
+  },
+  "last_close": 147.92,
+  "last_date": "2026-12-23",
+  "atr14": 6.02,
+  "vol_annual": 0.455,
+  "weekly_sd_usd": 9.34,
+  "ma40w": 147.24,
+  "high_52w": 201.47,
+  "low_52w_close": 115.25,
+  "fwd_pe_now": 14.5,
+  "zone1": {
    "level": 136.17,
+   "top": 139.18,
+   "bottom": 133.16,
    "strength": 3,
    "sources": [
     "daily swing low 2026-10-23",
     "volume shelf",
     "weekly swing close 2026-08-21"
-   ]
-  },
-  "last_close": 137.04,
-  "last_date": "2026-12-09",
-  "atr14": 5.84,
-  "vol_annual": 0.452,
-  "weekly_sd_usd": 8.58,
-  "ma40w": 147.71,
-  "high_52w": 201.47,
-  "low_52w_close": 115.25,
-  "fwd_pe_now": 13.4,
-  "zone1": {
-   "level": 115.05,
-   "top": 117.97,
-   "bottom": 112.13,
-   "strength": 4,
-   "sources": [
-    "52-week closing low",
-    "daily swing low 2026-11-05",
-    "daily swing low 2026-11-20",
-    "weekly swing close 2026-11-20"
    ],
-   "pct_from_last": -16.0,
-   "pct_from_high": -42.9,
-   "fwd_pe": 11.2,
-   "p_touch_13w": 0.5
+   "pct_from_last": -7.9,
+   "pct_from_high": -32.4,
+   "fwd_pe": 13.3,
+   "p_touch_13w": 0.76
   },
   "zone2": {
-   "level": 97.88,
-   "top": 100.81,
-   "bottom": 94.96,
-   "strength": 0,
+   "level": 124.28,
+   "top": 127.3,
+   "bottom": 121.27,
+   "strength": 4,
    "sources": [
-    "volatility band (no structural support)"
+    "daily swing low 2026-12-07",
+    "daily swing low 2026-12-11",
+    "volume shelf"
    ],
-   "pct_from_last": -28.6,
-   "pct_from_high": -51.4,
-   "fwd_pe": 9.6,
-   "p_touch_13w": 0.18
+   "pct_from_last": -16.0,
+   "pct_from_high": -38.3,
+   "fwd_pe": 12.1,
+   "p_touch_13w": 0.51
   },
   "ceiling": {
-   "level": 147.82,
-   "pct_from_last": 7.9,
+   "level": 158.74,
+   "pct_from_last": 7.3,
    "sources": [
-    "daily swing high 2026-10-28"
+    "daily swing high 2026-10-21"
    ]
   },
   "all_levels_below": [
+   {
+    "level": 146.63,
+    "strength": 2,
+    "sources": [
+     "40-week average",
+     "weekly swing close 2026-03-20"
+    ]
+   },
+   {
+    "level": 139.07,
+    "strength": 2,
+    "sources": [
+     "weekly swing close 2026-05-15",
+     "weekly swing close 2026-09-25"
+    ]
+   },
    {
     "level": 136.17,
     "strength": 3,
@@ -63,6 +79,15 @@
      "daily swing low 2026-10-23",
      "volume shelf",
      "weekly swing close 2026-08-21"
+    ]
+   },
+   {
+    "level": 124.28,
+    "strength": 4,
+    "sources": [
+     "daily swing low 2026-12-07",
+     "daily swing low 2026-12-11",
+     "volume shelf"
     ]
    },
    {
@@ -80,61 +105,61 @@
  "NEE": {
   "ticker": "NEE",
   "testing_now": {
-   "level": 83.73,
+   "level": 83.21,
    "strength": 2,
    "sources": [
     "volume shelf",
     "weekly swing close 2026-11-20"
    ]
   },
-  "last_close": 84.91,
-  "last_date": "2026-12-09",
-  "atr14": 1.48,
-  "vol_annual": 0.185,
-  "weekly_sd_usd": 2.17,
-  "ma40w": 86.84,
+  "last_close": 83.53,
+  "last_date": "2026-12-23",
+  "atr14": 1.55,
+  "vol_annual": 0.192,
+  "weekly_sd_usd": 2.22,
+  "ma40w": 86.62,
   "high_52w": 96.95,
   "low_52w_close": 76.08,
-  "fwd_pe_now": 20.8,
+  "fwd_pe_now": 20.4,
   "zone1": {
-   "level": 82.39,
-   "top": 83.13,
-   "bottom": 81.65,
-   "strength": 2,
-   "sources": [
-    "daily swing low 2026-11-23",
-    "weekly swing close 2026-08-28"
-   ],
-   "pct_from_last": -3.0,
-   "pct_from_high": -15.0,
-   "fwd_pe": 20.1,
-   "p_touch_13w": 0.77
-  },
-  "zone2": {
-   "level": 79.89,
-   "top": 80.63,
-   "bottom": 79.15,
+   "level": 81.84,
+   "top": 82.62,
+   "bottom": 81.06,
    "strength": 3,
    "sources": [
-    "daily swing low 2026-10-28",
-    "weekly swing close 2025-12-19",
-    "weekly swing close 2026-01-09"
+    "daily swing low 2026-11-23",
+    "volume shelf",
+    "weekly swing close 2026-08-28"
    ],
-   "pct_from_last": -5.9,
-   "pct_from_high": -17.6,
-   "fwd_pe": 19.5,
-   "p_touch_13w": 0.54
+   "pct_from_last": -2.0,
+   "pct_from_high": -15.6,
+   "fwd_pe": 20.0,
+   "p_touch_13w": 0.86
+  },
+  "zone2": {
+   "level": 78.22,
+   "top": 79.0,
+   "bottom": 77.44,
+   "strength": 2,
+   "sources": [
+    "daily swing low 2026-10-21",
+    "daily swing low 2026-12-16"
+   ],
+   "pct_from_last": -6.4,
+   "pct_from_high": -19.3,
+   "fwd_pe": 19.1,
+   "p_touch_13w": 0.53
   },
   "ceiling": {
    "level": 85.86,
-   "pct_from_last": 1.1,
+   "pct_from_last": 2.8,
    "sources": [
     "daily swing high 2026-11-25"
    ]
   },
   "all_levels_below": [
    {
-    "level": 83.73,
+    "level": 83.21,
     "strength": 2,
     "sources": [
      "volume shelf",
@@ -142,10 +167,11 @@
     ]
    },
    {
-    "level": 82.39,
-    "strength": 2,
+    "level": 81.84,
+    "strength": 3,
     "sources": [
      "daily swing low 2026-11-23",
+     "volume shelf",
      "weekly swing close 2026-08-28"
     ]
    },
@@ -159,11 +185,11 @@
     ]
    },
    {
-    "level": 78.02,
+    "level": 78.22,
     "strength": 2,
     "sources": [
      "daily swing low 2026-10-21",
-     "volume shelf"
+     "daily swing low 2026-12-16"
     ]
    },
    {
@@ -178,65 +204,67 @@
  },
  "NVDA": {
   "ticker": "NVDA",
-  "testing_now": {
-   "level": 125.53,
-   "strength": 3,
+  "testing_now": null,
+  "last_close": 140.81,
+  "last_date": "2026-12-23",
+  "atr14": 7.78,
+  "vol_annual": 0.465,
+  "weekly_sd_usd": 9.08,
+  "ma40w": 199.19,
+  "high_52w": 233.95,
+  "low_52w_close": 125.53,
+  "fwd_pe_now": 11.6,
+  "zone1": {
+   "level": 125.02,
+   "top": 128.91,
+   "bottom": 121.12,
+   "strength": 4,
    "sources": [
     "52-week closing low",
     "daily swing low 2026-11-20",
+    "daily swing low 2026-12-16",
     "weekly swing close 2026-11-20"
-   ]
-  },
-  "last_close": 132.82,
-  "last_date": "2026-12-09",
-  "atr14": 12.79,
-  "vol_annual": 0.468,
-  "weekly_sd_usd": 8.63,
-  "ma40w": 200.1,
-  "high_52w": 243.37,
-  "low_52w_close": 125.53,
-  "fwd_pe_now": 10.9,
-  "zone1": {
-   "level": 119.88,
-   "top": 126.27,
-   "bottom": 113.48,
-   "strength": 0,
-   "sources": [
-    "volatility band (no structural support)"
    ],
-   "pct_from_last": -9.7,
-   "pct_from_high": -50.7,
-   "fwd_pe": 9.9,
-   "p_touch_13w": 0.8
+   "pct_from_last": -11.2,
+   "pct_from_high": -46.6,
+   "fwd_pe": 10.3,
+   "p_touch_13w": 0.68
   },
   "zone2": {
-   "level": 102.63,
-   "top": 109.02,
-   "bottom": 96.23,
+   "level": 106.86,
+   "top": 110.76,
+   "bottom": 102.97,
    "strength": 0,
    "sources": [
     "volatility band (no structural support)"
    ],
-   "pct_from_last": -22.7,
-   "pct_from_high": -57.8,
-   "fwd_pe": 8.4,
-   "p_touch_13w": 0.4
+   "pct_from_last": -24.1,
+   "pct_from_high": -54.3,
+   "fwd_pe": 8.8,
+   "p_touch_13w": 0.31
   },
   "ceiling": {
-   "level": 165.74,
-   "pct_from_last": 24.8,
+   "level": 159.98,
+   "pct_from_last": 13.6,
    "sources": [
-    "daily swing high 2026-11-23",
     "daily swing high 2026-12-01"
    ]
   },
   "all_levels_below": [
    {
-    "level": 125.53,
-    "strength": 3,
+    "level": 129.93,
+    "strength": 1,
+    "sources": [
+     "volume shelf"
+    ]
+   },
+   {
+    "level": 125.02,
+    "strength": 4,
     "sources": [
      "52-week closing low",
      "daily swing low 2026-11-20",
+     "daily swing low 2026-12-16",
      "weekly swing close 2026-11-20"
     ]
    }
@@ -244,56 +272,51 @@
  },
  "TSM": {
   "ticker": "TSM",
-  "testing_now": {
-   "level": 322.73,
-   "strength": 4,
+  "testing_now": null,
+  "last_close": 349.85,
+  "last_date": "2026-12-23",
+  "atr14": 14.25,
+  "vol_annual": 0.379,
+  "weekly_sd_usd": 18.4,
+  "ma40w": 401.87,
+  "high_52w": 472.78,
+  "low_52w_close": 275.06,
+  "fwd_pe_now": 15.5,
+  "zone1": {
+   "level": 318.71,
+   "top": 325.83,
+   "bottom": 311.58,
+   "strength": 5,
    "sources": [
     "daily swing low 2026-11-20",
+    "daily swing low 2026-12-15",
     "weekly swing close 2026-01-30",
     "weekly swing close 2026-03-27",
     "weekly swing close 2026-11-20"
-   ]
-  },
-  "last_close": 341.43,
-  "last_date": "2026-12-09",
-  "atr14": 21.74,
-  "vol_annual": 0.382,
-  "weekly_sd_usd": 18.1,
-  "ma40w": 401.46,
-  "high_52w": 487.47,
-  "low_52w_close": 275.06,
-  "fwd_pe_now": 15.1,
-  "zone1": {
-   "level": 314.28,
-   "top": 325.15,
-   "bottom": 303.41,
-   "strength": 0,
-   "sources": [
-    "volatility band (no structural support)"
    ],
-   "pct_from_last": -8.0,
-   "pct_from_high": -35.5,
-   "fwd_pe": 13.9,
-   "p_touch_13w": 0.76
+   "pct_from_last": -8.9,
+   "pct_from_high": -32.6,
+   "fwd_pe": 14.1,
+   "p_touch_13w": 0.68
   },
   "zone2": {
    "level": 275.06,
-   "top": 285.93,
-   "bottom": 264.19,
+   "top": 282.19,
+   "bottom": 267.94,
    "strength": 3,
    "sources": [
     "52-week closing low",
     "weekly swing close 2025-11-21",
     "weekly swing close 2025-12-19"
    ],
-   "pct_from_last": -19.4,
-   "pct_from_high": -43.6,
+   "pct_from_last": -21.4,
+   "pct_from_high": -41.8,
    "fwd_pe": 12.2,
-   "p_touch_13w": 0.35
+   "p_touch_13w": 0.26
   },
   "ceiling": {
    "level": 384.38,
-   "pct_from_last": 12.6,
+   "pct_from_last": 9.9,
    "sources": [
     "daily swing high 2026-11-23",
     "daily swing high 2026-12-03"
@@ -301,10 +324,11 @@
   },
   "all_levels_below": [
    {
-    "level": 322.73,
-    "strength": 4,
+    "level": 318.71,
+    "strength": 5,
     "sources": [
      "daily swing low 2026-11-20",
+     "daily swing low 2026-12-15",
      "weekly swing close 2026-01-30",
      "weekly swing close 2026-03-27",
      "weekly swing close 2026-11-20"
@@ -324,7 +348,25 @@
  "GOOGL": {
   "ticker": "GOOGL",
   "testing_now": {
-   "level": 277.0,
+   "level": 284.77,
+   "strength": 2,
+   "sources": [
+    "volume shelf"
+   ]
+  },
+  "last_close": 289.42,
+  "last_date": "2026-12-23",
+  "atr14": 8.59,
+  "vol_annual": 0.361,
+  "weekly_sd_usd": 14.51,
+  "ma40w": 334.58,
+  "high_52w": 400.8,
+  "low_52w_close": 259.92,
+  "fwd_pe_now": 21.5,
+  "zone1": {
+   "level": 276.67,
+   "top": 280.96,
+   "bottom": 272.37,
    "strength": 6,
    "sources": [
     "daily swing low 2026-10-30",
@@ -333,58 +375,47 @@
     "weekly swing close 2025-11-14",
     "weekly swing close 2026-03-27",
     "weekly swing close 2026-10-30"
-   ]
+   ],
+   "pct_from_last": -4.4,
+   "pct_from_high": -31.0,
+   "fwd_pe": 20.5,
+   "p_touch_13w": 0.83
   },
-  "last_close": 282.54,
-  "last_date": "2026-12-09",
-  "atr14": 11.8,
-  "vol_annual": 0.364,
-  "weekly_sd_usd": 14.28,
-  "ma40w": 334.98,
-  "high_52w": 400.8,
-  "low_52w_close": 259.92,
-  "fwd_pe_now": 20.9,
-  "zone1": {
-   "level": 262.73,
-   "top": 268.63,
-   "bottom": 256.83,
-   "strength": 3,
+  "zone2": {
+   "level": 261.33,
+   "top": 265.62,
+   "bottom": 257.03,
+   "strength": 4,
    "sources": [
     "52-week closing low",
     "daily swing low 2026-11-25",
+    "daily swing low 2026-12-16",
     "weekly swing close 2026-11-20"
    ],
-   "pct_from_last": -7.0,
-   "pct_from_high": -34.4,
-   "fwd_pe": 19.5,
-   "p_touch_13w": 0.75
-  },
-  "zone2": {
-   "level": 234.17,
-   "top": 240.07,
-   "bottom": 228.27,
-   "strength": 0,
-   "sources": [
-    "volatility band (no structural support)"
-   ],
-   "pct_from_last": -17.1,
-   "pct_from_high": -41.6,
-   "fwd_pe": 17.4,
-   "p_touch_13w": 0.37
+   "pct_from_last": -9.7,
+   "pct_from_high": -34.8,
+   "fwd_pe": 19.4,
+   "p_touch_13w": 0.62
   },
   "ceiling": {
-   "level": 299.09,
-   "pct_from_last": 5.9,
+   "level": 296.49,
+   "pct_from_last": 2.4,
    "sources": [
     "daily swing high 2026-11-04",
-    "daily swing high 2026-11-13",
     "daily swing high 2026-11-19",
     "daily swing high 2026-12-01"
    ]
   },
   "all_levels_below": [
    {
-    "level": 277.0,
+    "level": 284.77,
+    "strength": 2,
+    "sources": [
+     "volume shelf"
+    ]
+   },
+   {
+    "level": 276.67,
     "strength": 6,
     "sources": [
      "daily swing low 2026-10-30",
@@ -396,11 +427,12 @@
     ]
    },
    {
-    "level": 262.73,
-    "strength": 3,
+    "level": 261.33,
+    "strength": 4,
     "sources": [
      "52-week closing low",
      "daily swing low 2026-11-25",
+     "daily swing low 2026-12-16",
      "weekly swing close 2026-11-20"
     ]
    }
@@ -409,58 +441,56 @@
  "UNP": {
   "ticker": "UNP",
   "testing_now": {
-   "level": 289.41,
-   "strength": 5,
+   "level": 287.29,
+   "strength": 3,
    "sources": [
-    "daily swing low 2026-11-06",
     "daily swing low 2026-11-24",
     "volume shelf",
-    "weekly swing close 2026-07-31",
     "weekly swing close 2026-11-20"
    ]
   },
-  "last_close": 293.05,
-  "last_date": "2026-12-09",
-  "atr14": 6.53,
-  "vol_annual": 0.22,
-  "weekly_sd_usd": 8.95,
-  "ma40w": 277.7,
+  "last_close": 288.9,
+  "last_date": "2026-12-23",
+  "atr14": 5.6,
+  "vol_annual": 0.229,
+  "weekly_sd_usd": 9.19,
+  "ma40w": 278.4,
   "high_52w": 309.86,
   "low_52w_close": 216.61,
-  "fwd_pe_now": 21.5,
+  "fwd_pe_now": 21.2,
   "zone1": {
-   "level": 275.96,
-   "top": 279.22,
-   "bottom": 272.7,
+   "level": 276.2,
+   "top": 279.0,
+   "bottom": 273.4,
    "strength": 4,
    "sources": [
     "40-week average",
-    "daily swing low 2026-10-08",
     "daily swing low 2026-10-22",
+    "daily swing low 2026-12-17",
     "weekly swing close 2026-09-25"
    ],
-   "pct_from_last": -5.8,
+   "pct_from_last": -4.4,
    "pct_from_high": -10.9,
-   "fwd_pe": 20.2,
-   "p_touch_13w": 0.63
+   "fwd_pe": 20.3,
+   "p_touch_13w": 0.72
   },
   "zone2": {
-   "level": 259.76,
-   "top": 263.02,
-   "bottom": 256.5,
+   "level": 263.64,
+   "top": 266.44,
+   "bottom": 260.85,
    "strength": 2,
    "sources": [
-    "weekly swing close 2026-05-29",
-    "weekly swing close 2026-06-19"
+    "weekly swing close 2026-05-08",
+    "weekly swing close 2026-05-29"
    ],
-   "pct_from_last": -11.4,
-   "pct_from_high": -16.2,
-   "fwd_pe": 19.1,
-   "p_touch_13w": 0.31
+   "pct_from_last": -8.7,
+   "pct_from_high": -14.9,
+   "fwd_pe": 19.3,
+   "p_touch_13w": 0.45
   },
   "ceiling": {
    "level": 307.16,
-   "pct_from_last": 4.8,
+   "pct_from_last": 6.3,
    "sources": [
     "daily swing high 2026-11-04",
     "daily swing high 2026-11-13",
@@ -469,47 +499,51 @@
   },
   "all_levels_below": [
    {
-    "level": 289.41,
-    "strength": 5,
+    "level": 287.29,
+    "strength": 3,
     "sources": [
-     "daily swing low 2026-11-06",
      "daily swing low 2026-11-24",
      "volume shelf",
-     "weekly swing close 2026-07-31",
      "weekly swing close 2026-11-20"
     ]
    },
    {
-    "level": 275.96,
+    "level": 276.2,
     "strength": 4,
     "sources": [
      "40-week average",
-     "daily swing low 2026-10-08",
      "daily swing low 2026-10-22",
+     "daily swing low 2026-12-17",
      "weekly swing close 2026-09-25"
     ]
    },
    {
-    "level": 264.65,
-    "strength": 1,
+    "level": 263.64,
+    "strength": 2,
     "sources": [
-     "weekly swing close 2026-05-08"
+     "weekly swing close 2026-05-08",
+     "weekly swing close 2026-05-29"
     ]
    },
    {
-    "level": 259.76,
-    "strength": 2,
+    "level": 256.88,
+    "strength": 1,
     "sources": [
-     "weekly swing close 2026-05-29",
      "weekly swing close 2026-06-19"
     ]
    },
    {
-    "level": 231.68,
-    "strength": 2,
+    "level": 234.92,
+    "strength": 1,
     "sources": [
-     "weekly swing close 2026-01-09",
      "weekly swing close 2026-03-20"
+    ]
+   },
+   {
+    "level": 228.44,
+    "strength": 1,
+    "sources": [
+     "weekly swing close 2026-01-09"
     ]
    },
    {
@@ -523,56 +557,49 @@
  },
  "NU": {
   "ticker": "NU",
-  "testing_now": {
-   "level": 12.6,
-   "strength": 1,
-   "sources": [
-    "volume shelf"
-   ]
-  },
-  "last_close": 13.03,
-  "last_date": "2026-12-09",
-  "atr14": 0.56,
+  "testing_now": null,
+  "last_close": 13.24,
+  "last_date": "2026-12-23",
+  "atr14": 0.44,
   "vol_annual": 0.521,
-  "weekly_sd_usd": 0.94,
-  "ma40w": 13.7,
+  "weekly_sd_usd": 0.96,
+  "ma40w": 13.66,
   "high_52w": 18.04,
   "low_52w_close": 11.27,
-  "fwd_pe_now": 13.6,
+  "fwd_pe_now": 13.8,
   "zone1": {
-   "level": 11.27,
-   "top": 11.55,
-   "bottom": 10.99,
-   "strength": 6,
+   "level": 11.87,
+   "top": 12.09,
+   "bottom": 11.65,
+   "strength": 5,
    "sources": [
-    "52-week closing low",
-    "daily swing low 2026-10-26",
-    "daily swing low 2026-11-05",
-    "daily swing low 2026-11-20",
-    "weekly swing close 2026-10-30",
-    "weekly swing close 2026-11-20"
+    "daily swing low 2026-11-12",
+    "daily swing low 2026-12-08",
+    "volume shelf",
+    "weekly swing close 2026-05-15",
+    "weekly swing close 2026-06-05"
    ],
-   "pct_from_last": -13.5,
-   "pct_from_high": -37.5,
-   "fwd_pe": 11.8,
-   "p_touch_13w": 0.64
+   "pct_from_last": -10.4,
+   "pct_from_high": -34.2,
+   "fwd_pe": 12.4,
+   "p_touch_13w": 0.71
   },
   "zone2": {
-   "level": 9.39,
-   "top": 9.66,
-   "bottom": 9.11,
+   "level": 9.96,
+   "top": 10.17,
+   "bottom": 9.74,
    "strength": 0,
    "sources": [
     "volatility band (no structural support)"
    ],
-   "pct_from_last": -28.0,
-   "pct_from_high": -48.0,
-   "fwd_pe": 9.8,
-   "p_touch_13w": 0.26
+   "pct_from_last": -24.8,
+   "pct_from_high": -44.8,
+   "fwd_pe": 10.4,
+   "p_touch_13w": 0.32
   },
   "ceiling": {
    "level": 13.38,
-   "pct_from_last": 2.7,
+   "pct_from_last": 1.1,
    "sources": [
     "daily swing high 2026-11-13",
     "daily swing high 2026-11-27"
@@ -580,17 +607,26 @@
   },
   "all_levels_below": [
    {
-    "level": 12.6,
+    "level": 12.74,
     "strength": 1,
     "sources": [
      "volume shelf"
     ]
    },
    {
-    "level": 12.01,
-    "strength": 4,
+    "level": 12.27,
+    "strength": 2,
+    "sources": [
+     "daily swing low 2026-12-16",
+     "volume shelf"
+    ]
+   },
+   {
+    "level": 11.87,
+    "strength": 5,
     "sources": [
      "daily swing low 2026-11-12",
+     "daily swing low 2026-12-08",
      "volume shelf",
      "weekly swing close 2026-05-15",
      "weekly swing close 2026-06-05"
@@ -612,95 +648,95 @@
  },
  "MCD": {
   "ticker": "MCD",
-  "testing_now": {
-   "level": 280.02,
-   "strength": 1,
-   "sources": [
-    "volume shelf"
-   ]
-  },
-  "last_close": 282.3,
-  "last_date": "2026-12-09",
-  "atr14": 5.35,
-  "vol_annual": 0.181,
+  "testing_now": null,
+  "last_close": 284.84,
+  "last_date": "2026-12-23",
+  "atr14": 4.45,
+  "vol_annual": 0.18,
   "weekly_sd_usd": 7.1,
-  "ma40w": 276.16,
+  "ma40w": 275.02,
   "high_52w": 341.06,
   "low_52w_close": 231.89,
-  "fwd_pe_now": 21.3,
+  "fwd_pe_now": 21.5,
   "zone1": {
-   "level": 275.21,
-   "top": 277.89,
-   "bottom": 272.54,
+   "level": 275.39,
+   "top": 277.61,
+   "bottom": 273.16,
    "strength": 4,
    "sources": [
     "40-week average",
-    "daily swing low 2026-12-01",
+    "daily swing low 2026-12-17",
     "volume shelf",
     "weekly swing close 2026-05-08"
    ],
-   "pct_from_last": -2.5,
+   "pct_from_last": -3.3,
    "pct_from_high": -19.3,
    "fwd_pe": 20.8,
-   "p_touch_13w": 0.82
+   "p_touch_13w": 0.74
   },
   "zone2": {
-   "level": 267.47,
-   "top": 270.15,
-   "bottom": 264.8,
-   "strength": 3,
+   "level": 266.12,
+   "top": 268.34,
+   "bottom": 263.89,
+   "strength": 2,
    "sources": [
     "daily swing low 2026-11-19",
-    "weekly swing close 2026-06-26",
     "weekly swing close 2026-07-24"
    ],
-   "pct_from_last": -5.3,
-   "pct_from_high": -21.6,
-   "fwd_pe": 20.2,
-   "p_touch_13w": 0.59
+   "pct_from_last": -6.6,
+   "pct_from_high": -22.0,
+   "fwd_pe": 20.1,
+   "p_touch_13w": 0.48
   },
   "ceiling": {
-   "level": 285.1,
-   "pct_from_last": 1.0,
+   "level": 288.72,
+   "pct_from_last": 1.4,
    "sources": [
-    "daily swing high 2026-11-10",
-    "daily swing high 2026-11-25"
+    "daily swing high 2026-11-25",
+    "daily swing high 2026-12-07",
+    "daily swing high 2026-12-14"
    ]
   },
   "all_levels_below": [
    {
-    "level": 280.02,
-    "strength": 1,
+    "level": 280.16,
+    "strength": 2,
     "sources": [
+     "daily swing low 2026-12-10",
      "volume shelf"
     ]
    },
    {
-    "level": 275.21,
+    "level": 275.39,
     "strength": 4,
     "sources": [
      "40-week average",
-     "daily swing low 2026-12-01",
+     "daily swing low 2026-12-17",
      "volume shelf",
      "weekly swing close 2026-05-08"
     ]
    },
    {
-    "level": 267.47,
-    "strength": 3,
+    "level": 270.29,
+    "strength": 2,
+    "sources": [
+     "daily swing low 2026-12-01",
+     "weekly swing close 2026-06-26"
+    ]
+   },
+   {
+    "level": 266.12,
+    "strength": 2,
     "sources": [
      "daily swing low 2026-11-19",
-     "weekly swing close 2026-06-26",
      "weekly swing close 2026-07-24"
     ]
    },
    {
-    "level": 231.88,
-    "strength": 4,
+    "level": 231.89,
+    "strength": 2,
     "sources": [
      "52-week closing low",
-     "daily swing low 2026-10-05",
-     "volume shelf",
      "weekly swing close 2026-10-02"
     ]
    }
@@ -709,77 +745,81 @@
  "NBIS": {
   "ticker": "NBIS",
   "testing_now": {
-   "level": 89.33,
-   "strength": 1,
+   "level": 87.95,
+   "strength": 4,
    "sources": [
+    "volume shelf",
+    "weekly swing close 2025-12-26",
+    "weekly swing close 2026-01-30",
     "weekly swing close 2026-03-06"
    ]
   },
-  "last_close": 100.11,
-  "last_date": "2026-12-09",
-  "atr14": 12.56,
-  "vol_annual": 1.012,
-  "weekly_sd_usd": 14.05,
-  "ma40w": 180.51,
+  "last_close": 95.31,
+  "last_date": "2026-12-23",
+  "atr14": 8.48,
+  "vol_annual": 1.004,
+  "weekly_sd_usd": 13.27,
+  "ma40w": 180.93,
   "high_52w": 286.69,
   "low_52w_close": 81.31,
   "fwd_pe_now": null,
   "zone1": {
-   "level": 82.28,
-   "top": 88.57,
-   "bottom": 76.0,
-   "strength": 6,
+   "level": 81.31,
+   "top": 85.55,
+   "bottom": 77.07,
+   "strength": 5,
    "sources": [
     "52-week closing low",
     "daily swing low 2026-11-25",
+    "daily swing low 2026-12-11",
     "weekly swing close 2025-11-21",
-    "weekly swing close 2025-12-26",
-    "weekly swing close 2026-01-30",
     "weekly swing close 2026-11-20"
    ],
-   "pct_from_last": -17.8,
-   "pct_from_high": -71.3,
+   "pct_from_last": -14.7,
+   "pct_from_high": -71.6,
    "fwd_pe": null,
-   "p_touch_13w": 0.81
+   "p_touch_13w": 0.82
   },
   "zone2": {
-   "level": 54.19,
-   "top": 60.47,
-   "bottom": 47.9,
+   "level": 54.77,
+   "top": 59.0,
+   "bottom": 50.53,
    "strength": 0,
    "sources": [
     "volatility band (no structural support)"
    ],
-   "pct_from_last": -45.9,
-   "pct_from_high": -81.1,
+   "pct_from_last": -42.5,
+   "pct_from_high": -80.9,
    "fwd_pe": null,
-   "p_touch_13w": 0.37
+   "p_touch_13w": 0.39
   },
   "ceiling": {
-   "level": 116.06,
-   "pct_from_last": 15.9,
+   "level": 103.5,
+   "pct_from_last": 8.6,
    "sources": [
-    "daily swing high 2026-11-19",
-    "daily swing high 2026-12-03"
+    "daily swing high 2026-12-10",
+    "daily swing high 2026-12-18"
    ]
   },
   "all_levels_below": [
    {
-    "level": 89.33,
-    "strength": 1,
+    "level": 87.95,
+    "strength": 4,
     "sources": [
+     "volume shelf",
+     "weekly swing close 2025-12-26",
+     "weekly swing close 2026-01-30",
      "weekly swing close 2026-03-06"
     ]
    },
    {
-    "level": 82.28,
-    "strength": 6,
+    "level": 81.31,
+    "strength": 5,
     "sources": [
      "52-week closing low",
      "daily swing low 2026-11-25",
+     "daily swing low 2026-12-11",
      "weekly swing close 2025-11-21",
-     "weekly swing close 2025-12-26",
-     "weekly swing close 2026-01-30",
      "weekly swing close 2026-11-20"
     ]
    }
@@ -788,61 +828,78 @@
  "AMD": {
   "ticker": "AMD",
   "testing_now": {
-   "level": 427.77,
-   "strength": 2,
+   "level": 466.38,
+   "strength": 5,
    "sources": [
+    "40-week average",
     "volume shelf",
-    "weekly swing close 2026-11-20"
+    "weekly swing close 2026-06-05",
+    "weekly swing close 2026-07-31",
+    "weekly swing close 2026-08-28"
    ]
   },
-  "last_close": 437.85,
-  "last_date": "2026-12-09",
-  "atr14": 40.51,
-  "vol_annual": 0.674,
-  "weekly_sd_usd": 40.93,
-  "ma40w": 447.6,
-  "high_52w": 658.52,
+  "last_close": 487.62,
+  "last_date": "2026-12-23",
+  "atr14": 32.27,
+  "vol_annual": 0.677,
+  "weekly_sd_usd": 45.8,
+  "ma40w": 455.61,
+  "high_52w": 633.91,
   "low_52w_close": 192.43,
-  "fwd_pe_now": 39.2,
+  "fwd_pe_now": 43.6,
   "zone1": {
-   "level": 386.25,
-   "top": 406.5,
-   "bottom": 366.0,
-   "strength": 2,
+   "level": 418.8,
+   "top": 434.93,
+   "bottom": 402.67,
+   "strength": 3,
    "sources": [
-    "daily swing low 2026-11-05",
-    "daily swing low 2026-11-25"
+    "daily swing low 2026-12-11",
+    "volume shelf",
+    "weekly swing close 2026-11-20"
    ],
-   "pct_from_last": -11.8,
-   "pct_from_high": -41.3,
-   "fwd_pe": 34.6,
-   "p_touch_13w": 0.8
+   "pct_from_last": -14.1,
+   "pct_from_high": -33.9,
+   "fwd_pe": 37.5,
+   "p_touch_13w": 0.72
   },
   "zone2": {
-   "level": 304.4,
-   "top": 324.65,
-   "bottom": 284.14,
+   "level": 327.19,
+   "top": 343.33,
+   "bottom": 311.06,
    "strength": 0,
    "sources": [
     "volatility band (no structural support)"
    ],
-   "pct_from_last": -30.5,
-   "pct_from_high": -53.8,
-   "fwd_pe": 27.2,
-   "p_touch_13w": 0.39
+   "pct_from_last": -32.9,
+   "pct_from_high": -48.4,
+   "fwd_pe": 29.3,
+   "p_touch_13w": 0.32
   },
   "ceiling": {
-   "level": 492.77,
-   "pct_from_last": 12.5,
+   "level": 504.2,
+   "pct_from_last": 3.4,
    "sources": [
-    "daily swing high 2026-12-03"
+    "daily swing high 2026-12-03",
+    "daily swing high 2026-12-18"
    ]
   },
   "all_levels_below": [
    {
-    "level": 427.77,
-    "strength": 2,
+    "level": 466.38,
+    "strength": 5,
     "sources": [
+     "40-week average",
+     "volume shelf",
+     "weekly swing close 2026-06-05",
+     "weekly swing close 2026-07-31",
+     "weekly swing close 2026-08-28"
+    ]
+   },
+   {
+    "level": 418.8,
+    "strength": 3,
+    "sources": [
+     "daily swing low 2026-12-11",
      "volume shelf",
      "weekly swing close 2026-11-20"
     ]
@@ -871,71 +928,101 @@
  "CEG": {
   "ticker": "CEG",
   "testing_now": {
-   "level": 237.04,
-   "strength": 6,
+   "level": 272.62,
+   "strength": 4,
    "sources": [
-    "52-week closing low",
-    "daily swing low 2026-11-05",
-    "daily swing low 2026-11-25",
+    "40-week average",
     "volume shelf",
-    "weekly swing close 2026-07-03",
-    "weekly swing close 2026-11-20"
+    "weekly swing close 2026-04-03",
+    "weekly swing close 2026-05-15"
    ]
   },
-  "last_close": 242.32,
-  "last_date": "2026-12-09",
-  "atr14": 12.22,
-  "vol_annual": 0.492,
-  "weekly_sd_usd": 16.54,
-  "ma40w": 274.02,
+  "last_close": 281.66,
+  "last_date": "2026-12-23",
+  "atr14": 10.44,
+  "vol_annual": 0.498,
+  "weekly_sd_usd": 19.45,
+  "ma40w": 272.89,
   "high_52w": 389.19,
   "low_52w_close": 237.41,
-  "fwd_pe_now": 19.6,
+  "fwd_pe_now": 22.8,
   "zone1": {
-   "level": 217.51,
-   "top": 223.62,
-   "bottom": 211.4,
-   "strength": 0,
+   "level": 258.06,
+   "top": 263.29,
+   "bottom": 252.84,
+   "strength": 4,
    "sources": [
-    "volatility band (no structural support)"
+    "volume shelf",
+    "weekly swing close 2026-02-06",
+    "weekly swing close 2026-06-12",
+    "weekly swing close 2026-09-18"
    ],
-   "pct_from_last": -10.2,
-   "pct_from_high": -44.1,
-   "fwd_pe": 17.6,
-   "p_touch_13w": 0.72
+   "pct_from_last": -8.4,
+   "pct_from_high": -33.7,
+   "fwd_pe": 20.8,
+   "p_touch_13w": 0.76
   },
   "zone2": {
-   "level": 184.44,
-   "top": 190.55,
-   "bottom": 178.33,
-   "strength": 0,
+   "level": 230.57,
+   "top": 235.79,
+   "bottom": 225.35,
+   "strength": 3,
    "sources": [
-    "volatility band (no structural support)"
+    "daily swing low 2026-11-05",
+    "daily swing low 2026-11-25",
+    "daily swing low 2026-12-11"
    ],
-   "pct_from_last": -23.9,
-   "pct_from_high": -52.6,
-   "fwd_pe": 14.9,
-   "p_touch_13w": 0.33
+   "pct_from_last": -18.1,
+   "pct_from_high": -40.8,
+   "fwd_pe": 18.6,
+   "p_touch_13w": 0.47
   },
   "ceiling": {
-   "level": 269.01,
-   "pct_from_last": 11.0,
+   "level": 284.97,
+   "pct_from_last": 1.2,
    "sources": [
-    "daily swing high 2026-11-02",
-    "daily swing high 2026-12-03"
+    "daily swing high 2026-11-13"
    ]
   },
   "all_levels_below": [
    {
-    "level": 237.04,
-    "strength": 6,
+    "level": 272.62,
+    "strength": 4,
+    "sources": [
+     "40-week average",
+     "volume shelf",
+     "weekly swing close 2026-04-03",
+     "weekly swing close 2026-05-15"
+    ]
+   },
+   {
+    "level": 258.06,
+    "strength": 4,
+    "sources": [
+     "volume shelf",
+     "weekly swing close 2026-02-06",
+     "weekly swing close 2026-06-12",
+     "weekly swing close 2026-09-18"
+    ]
+   },
+   {
+    "level": 239.25,
+    "strength": 5,
     "sources": [
      "52-week closing low",
-     "daily swing low 2026-11-05",
-     "daily swing low 2026-11-25",
+     "daily swing low 2026-10-23",
      "volume shelf",
      "weekly swing close 2026-07-03",
      "weekly swing close 2026-11-20"
+    ]
+   },
+   {
+    "level": 230.57,
+    "strength": 3,
+    "sources": [
+     "daily swing low 2026-11-05",
+     "daily swing low 2026-11-25",
+     "daily swing low 2026-12-11"
     ]
    }
   ]
@@ -943,69 +1030,72 @@
  "MU": {
   "ticker": "MU",
   "testing_now": {
-   "level": 720.87,
+   "level": 749.6,
    "strength": 1,
    "sources": [
     "volume shelf"
    ]
   },
-  "last_close": 739.08,
-  "last_date": "2026-12-09",
-  "atr14": 69.1,
-  "vol_annual": 0.795,
-  "weekly_sd_usd": 81.52,
-  "ma40w": 793.28,
+  "last_close": 771.03,
+  "last_date": "2026-12-23",
+  "atr14": 57.56,
+  "vol_annual": 0.792,
+  "weekly_sd_usd": 84.72,
+  "ma40w": 804.18,
   "high_52w": 1133.99,
   "low_52w_close": 207.37,
-  "fwd_pe_now": 4.4,
+  "fwd_pe_now": 4.6,
   "zone1": {
-   "level": 650.0,
-   "top": 684.55,
-   "bottom": 615.45,
-   "strength": 1,
+   "level": 653.88,
+   "top": 682.66,
+   "bottom": 625.1,
+   "strength": 3,
    "sources": [
-    "daily swing low 2026-11-05"
+    "daily swing low 2026-11-05",
+    "daily swing low 2026-12-07",
+    "volume shelf"
    ],
-   "pct_from_last": -12.1,
-   "pct_from_high": -42.7,
+   "pct_from_last": -15.2,
+   "pct_from_high": -42.3,
    "fwd_pe": 3.9,
-   "p_touch_13w": 0.83
+   "p_touch_13w": 0.75
   },
   "zone2": {
-   "level": 486.95,
-   "top": 521.5,
-   "bottom": 452.4,
+   "level": 484.44,
+   "top": 513.22,
+   "bottom": 455.66,
    "strength": 0,
    "sources": [
     "volatility band (no structural support)"
    ],
-   "pct_from_last": -34.1,
-   "pct_from_high": -57.1,
+   "pct_from_last": -37.2,
+   "pct_from_high": -57.3,
    "fwd_pe": 2.9,
-   "p_touch_13w": 0.41
+   "p_touch_13w": 0.34
   },
   "ceiling": {
-   "level": 774.8,
-   "pct_from_last": 4.8,
+   "level": 801.19,
+   "pct_from_last": 3.9,
    "sources": [
     "daily swing high 2026-11-11",
-    "daily swing high 2026-11-19",
     "daily swing high 2026-12-03"
    ]
   },
   "all_levels_below": [
    {
-    "level": 720.87,
+    "level": 749.6,
     "strength": 1,
     "sources": [
      "volume shelf"
     ]
    },
    {
-    "level": 650.0,
-    "strength": 1,
+    "level": 653.88,
+    "strength": 3,
     "sources": [
-     "daily swing low 2026-11-05"
+     "daily swing low 2026-11-05",
+     "daily swing low 2026-12-07",
+     "volume shelf"
     ]
    },
    {
@@ -1037,75 +1127,66 @@
  },
  "TLN": {
   "ticker": "TLN",
-  "testing_now": {
-   "level": 360.92,
-   "strength": 5,
+  "testing_now": null,
+  "last_close": 437.54,
+  "last_date": "2026-12-23",
+  "atr14": 16.71,
+  "vol_annual": 0.53,
+  "weekly_sd_usd": 32.17,
+  "ma40w": 350.66,
+  "high_52w": 439.89,
+  "low_52w_close": 292.3,
+  "fwd_pe_now": 14.7,
+  "zone1": {
+   "level": 360.54,
+   "top": 368.89,
+   "bottom": 352.19,
+   "strength": 7,
    "sources": [
+    "40-week average",
+    "daily swing low 2026-12-11",
     "volume shelf",
     "weekly swing close 2025-11-14",
     "weekly swing close 2025-12-05",
     "weekly swing close 2026-06-12",
     "weekly swing close 2026-07-03"
-   ]
-  },
-  "last_close": 378.56,
-  "last_date": "2026-12-09",
-  "atr14": 18.02,
-  "vol_annual": 0.53,
-  "weekly_sd_usd": 27.84,
-  "ma40w": 348.45,
-  "high_52w": 436.29,
-  "low_52w_close": 292.3,
-  "fwd_pe_now": 12.7,
-  "zone1": {
-   "level": 341.5,
-   "top": 350.5,
-   "bottom": 332.49,
-   "strength": 6,
-   "sources": [
-    "40-week average",
-    "daily swing low 2026-10-15",
-    "volume shelf",
-    "weekly swing close 2026-02-06",
-    "weekly swing close 2026-05-15",
-    "weekly swing close 2026-07-31"
    ],
-   "pct_from_last": -9.8,
-   "pct_from_high": -21.7,
-   "fwd_pe": 11.4,
-   "p_touch_13w": 0.75
+   "pct_from_last": -17.6,
+   "pct_from_high": -18.0,
+   "fwd_pe": 12.1,
+   "p_touch_13w": 0.51
   },
   "zone2": {
-   "level": 296.11,
-   "top": 305.11,
-   "bottom": 287.1,
+   "level": 324.19,
+   "top": 332.54,
+   "bottom": 315.84,
    "strength": 5,
    "sources": [
-    "52-week closing low",
-    "daily swing low 2026-11-05",
-    "weekly swing close 2026-03-20",
-    "weekly swing close 2026-08-28",
-    "weekly swing close 2026-09-18"
+    "daily swing low 2026-10-23",
+    "daily swing low 2026-11-20",
+    "volume shelf",
+    "weekly swing close 2026-04-10",
+    "weekly swing close 2026-10-23"
    ],
-   "pct_from_last": -21.8,
-   "pct_from_high": -32.1,
-   "fwd_pe": 9.9,
-   "p_touch_13w": 0.42
+   "pct_from_last": -25.9,
+   "pct_from_high": -26.3,
+   "fwd_pe": 10.9,
+   "p_touch_13w": 0.31
   },
   "ceiling": {
-   "level": 392.2,
-   "pct_from_last": 3.6,
+   "level": 439.89,
+   "pct_from_last": 0.5,
    "sources": [
-    "daily swing high 2026-10-12",
-    "daily swing high 2026-11-12",
-    "daily swing high 2026-12-03"
+    "52-week high"
    ]
   },
   "all_levels_below": [
    {
-    "level": 360.92,
-    "strength": 5,
+    "level": 360.54,
+    "strength": 7,
     "sources": [
+     "40-week average",
+     "daily swing low 2026-12-11",
      "volume shelf",
      "weekly swing close 2025-11-14",
      "weekly swing close 2025-12-05",
@@ -1114,27 +1195,25 @@
     ]
    },
    {
-    "level": 341.5,
-    "strength": 6,
+    "level": 334.24,
+    "strength": 5,
     "sources": [
-     "40-week average",
-     "daily swing low 2026-10-15",
      "volume shelf",
      "weekly swing close 2026-02-06",
      "weekly swing close 2026-05-15",
-     "weekly swing close 2026-07-31"
+     "weekly swing close 2026-07-31",
+     "weekly swing close 2026-11-20"
     ]
    },
    {
-    "level": 326.05,
-    "strength": 6,
+    "level": 324.19,
+    "strength": 5,
     "sources": [
      "daily swing low 2026-10-23",
      "daily swing low 2026-11-20",
      "volume shelf",
      "weekly swing close 2026-04-10",
-     "weekly swing close 2026-10-23",
-     "weekly swing close 2026-11-20"
+     "weekly swing close 2026-10-23"
     ]
    },
    {
@@ -1152,66 +1231,93 @@
  },
  "AVGO": {
   "ticker": "AVGO",
-  "testing_now": {
-   "level": 303.58,
-   "strength": 2,
-   "sources": [
-    "volume shelf",
-    "weekly swing close 2026-03-27"
-   ]
-  },
-  "last_close": 316.37,
-  "last_date": "2026-12-09",
-  "atr14": 18.99,
-  "vol_annual": 0.485,
-  "weekly_sd_usd": 21.27,
-  "ma40w": 365.48,
+  "testing_now": null,
+  "last_close": 399.65,
+  "last_date": "2026-12-23",
+  "atr14": 19.23,
+  "vol_annual": 0.52,
+  "weekly_sd_usd": 28.81,
+  "ma40w": 367.0,
   "high_52w": 446.77,
   "low_52w_close": 293.69,
-  "fwd_pe_now": 18.1,
+  "fwd_pe_now": 22.9,
   "zone1": {
-   "level": 291.73,
-   "top": 301.23,
-   "bottom": 282.23,
+   "level": 342.83,
+   "top": 352.44,
+   "bottom": 333.21,
    "strength": 4,
    "sources": [
-    "52-week closing low",
-    "daily swing low 2026-11-06",
-    "daily swing low 2026-11-25",
-    "weekly swing close 2026-11-06"
+    "volume shelf",
+    "weekly swing close 2025-11-21",
+    "weekly swing close 2025-12-19",
+    "weekly swing close 2026-09-25"
    ],
-   "pct_from_last": -7.8,
-   "pct_from_high": -34.7,
-   "fwd_pe": 16.7,
-   "p_touch_13w": 0.81
+   "pct_from_last": -14.2,
+   "pct_from_high": -23.3,
+   "fwd_pe": 19.7,
+   "p_touch_13w": 0.62
   },
   "zone2": {
-   "level": 249.2,
-   "top": 258.69,
-   "bottom": 239.7,
-   "strength": 0,
+   "level": 306.84,
+   "top": 316.45,
+   "bottom": 297.23,
+   "strength": 5,
    "sources": [
-    "volatility band (no structural support)"
+    "daily swing low 2026-10-30",
+    "daily swing low 2026-12-07",
+    "volume shelf",
+    "weekly swing close 2026-02-27",
+    "weekly swing close 2026-03-27"
    ],
-   "pct_from_last": -21.2,
-   "pct_from_high": -44.2,
-   "fwd_pe": 14.3,
-   "p_touch_13w": 0.41
+   "pct_from_last": -23.2,
+   "pct_from_high": -31.3,
+   "fwd_pe": 17.6,
+   "p_touch_13w": 0.38
   },
   "ceiling": {
-   "level": 349.23,
-   "pct_from_last": 10.4,
+   "level": 446.77,
+   "pct_from_last": 11.8,
    "sources": [
-    "daily swing high 2026-10-28",
-    "daily swing high 2026-12-01"
+    "52-week high"
    ]
   },
   "all_levels_below": [
    {
-    "level": 303.58,
+    "level": 363.72,
     "strength": 2,
     "sources": [
+     "40-week average",
+     "weekly swing close 2026-07-03"
+    ]
+   },
+   {
+    "level": 342.83,
+    "strength": 4,
+    "sources": [
      "volume shelf",
+     "weekly swing close 2025-11-21",
+     "weekly swing close 2025-12-19",
+     "weekly swing close 2026-09-25"
+    ]
+   },
+   {
+    "level": 323.15,
+    "strength": 4,
+    "sources": [
+     "daily swing low 2026-10-23",
+     "daily swing low 2026-11-16",
+     "volume shelf",
+     "weekly swing close 2026-01-23"
+    ]
+   },
+   {
+    "level": 306.84,
+    "strength": 5,
+    "sources": [
+     "daily swing low 2026-10-30",
+     "daily swing low 2026-12-07",
+     "volume shelf",
+     "weekly swing close 2026-02-27",
      "weekly swing close 2026-03-27"
     ]
    },
@@ -1229,83 +1335,86 @@
  },
  "QQQ": {
   "ticker": "QQQ",
-  "testing_now": {
-   "level": 647.05,
-   "strength": 1,
-   "sources": [
-    "daily swing low 2026-11-05"
-   ]
-  },
-  "last_close": 653.69,
-  "last_date": "2026-12-09",
-  "atr14": 20.48,
-  "vol_annual": 0.228,
-  "weekly_sd_usd": 20.69,
-  "ma40w": 685.38,
-  "high_52w": 762.86,
+  "testing_now": null,
+  "last_close": 677.26,
+  "last_date": "2026-12-23",
+  "atr14": 15.68,
+  "vol_annual": 0.229,
+  "weekly_sd_usd": 21.47,
+  "ma40w": 687.34,
+  "high_52w": 751.27,
   "low_52w_close": 562.58,
   "fwd_pe_now": null,
   "zone1": {
-   "level": 613.37,
-   "top": 623.61,
-   "bottom": 603.13,
-   "strength": 2,
+   "level": 647.05,
+   "top": 654.89,
+   "bottom": 639.21,
+   "strength": 3,
    "sources": [
-    "weekly swing close 2025-12-12",
-    "weekly swing close 2026-01-02"
+    "daily swing low 2026-11-05",
+    "volume shelf"
    ],
-   "pct_from_last": -6.2,
-   "pct_from_high": -19.6,
+   "pct_from_last": -4.5,
+   "pct_from_high": -13.9,
    "fwd_pe": null,
-   "p_touch_13w": 0.64
+   "p_touch_13w": 0.73
   },
   "zone2": {
-   "level": 562.58,
-   "top": 572.82,
-   "bottom": 552.34,
-   "strength": 2,
+   "level": 610.79,
+   "top": 618.63,
+   "bottom": 602.94,
+   "strength": 4,
    "sources": [
-    "52-week closing low",
-    "weekly swing close 2026-03-27"
+    "daily swing low 2026-11-20",
+    "weekly swing close 2025-12-12",
+    "weekly swing close 2026-01-02",
+    "weekly swing close 2026-11-20"
    ],
-   "pct_from_last": -13.9,
-   "pct_from_high": -26.3,
+   "pct_from_last": -9.8,
+   "pct_from_high": -18.7,
    "fwd_pe": null,
-   "p_touch_13w": 0.23
+   "p_touch_13w": 0.4
   },
   "ceiling": {
-   "level": 676.49,
-   "pct_from_last": 3.5,
+   "level": 698.51,
+   "pct_from_last": 3.1,
    "sources": [
-    "daily swing high 2026-11-11",
-    "daily swing high 2026-11-19",
-    "daily swing high 2026-12-03"
+    "daily swing high 2026-11-04",
+    "daily swing high 2026-11-11"
    ]
   },
   "all_levels_below": [
    {
     "level": 647.05,
+    "strength": 3,
+    "sources": [
+     "daily swing low 2026-11-05",
+     "volume shelf"
+    ]
+   },
+   {
+    "level": 626.34,
     "strength": 1,
     "sources": [
-     "daily swing low 2026-11-05"
+     "daily swing low 2026-12-15"
     ]
    },
    {
-    "level": 613.37,
-    "strength": 2,
-    "sources": [
-     "weekly swing close 2025-12-12",
-     "weekly swing close 2026-01-02"
-    ]
-   },
-   {
-    "level": 604.08,
+    "level": 610.79,
     "strength": 4,
     "sources": [
      "daily swing low 2026-11-20",
-     "weekly swing close 2025-11-21",
-     "weekly swing close 2026-02-13",
+     "weekly swing close 2025-12-12",
+     "weekly swing close 2026-01-02",
      "weekly swing close 2026-11-20"
+    ]
+   },
+   {
+    "level": 596.0,
+    "strength": 2,
+    "sources": [
+     "weekly swing close 2025-11-21",
+     "weekly swing close 2026-02-13"
     ]
    },
    {
@@ -1321,72 +1430,65 @@
  "IREN": {
   "ticker": "IREN",
   "testing_now": {
-   "level": 14.24,
-   "strength": 1,
-   "sources": [
-    "volume shelf"
-   ]
-  },
-  "last_close": 14.29,
-  "last_date": "2026-12-09",
-  "atr14": 1.93,
-  "vol_annual": 1.128,
-  "weekly_sd_usd": 2.24,
-  "ma40w": 31.91,
-  "high_52w": 46.68,
-  "low_52w_close": 11.82,
-  "fwd_pe_now": null,
-  "zone1": {
-   "level": 11.82,
-   "top": 12.79,
-   "bottom": 10.85,
+   "level": 11.58,
    "strength": 4,
    "sources": [
     "52-week closing low",
     "daily swing low 2026-11-25",
-    "volume shelf",
+    "daily swing low 2026-12-14",
     "weekly swing close 2026-11-20"
-   ],
-   "pct_from_last": -17.3,
-   "pct_from_high": -74.7,
-   "fwd_pe": null,
-   "p_touch_13w": 0.84
+   ]
   },
-  "zone2": {
-   "level": 7.35,
-   "top": 8.32,
-   "bottom": 6.38,
+  "last_close": 12.65,
+  "last_date": "2026-12-23",
+  "atr14": 1.36,
+  "vol_annual": 1.147,
+  "weekly_sd_usd": 2.01,
+  "ma40w": 30.03,
+  "high_52w": 46.68,
+  "low_52w_close": 11.82,
+  "fwd_pe_now": null,
+  "zone1": {
+   "level": 9.63,
+   "top": 10.31,
+   "bottom": 8.95,
    "strength": 0,
    "sources": [
     "volatility band (no structural support)"
    ],
-   "pct_from_last": -48.6,
-   "pct_from_high": -84.3,
+   "pct_from_last": -23.9,
+   "pct_from_high": -79.4,
    "fwd_pe": null,
-   "p_touch_13w": 0.39
+   "p_touch_13w": 0.75
+  },
+  "zone2": {
+   "level": 5.61,
+   "top": 6.29,
+   "bottom": 4.93,
+   "strength": 0,
+   "sources": [
+    "volatility band (no structural support)"
+   ],
+   "pct_from_last": -55.7,
+   "pct_from_high": -88.0,
+   "fwd_pe": null,
+   "p_touch_13w": 0.28
   },
   "ceiling": {
-   "level": 17.17,
-   "pct_from_last": 20.2,
+   "level": 14.53,
+   "pct_from_last": 14.9,
    "sources": [
-    "daily swing high 2026-12-03"
+    "daily swing high 2026-12-10"
    ]
   },
   "all_levels_below": [
    {
-    "level": 14.24,
-    "strength": 1,
-    "sources": [
-     "volume shelf"
-    ]
-   },
-   {
-    "level": 11.82,
+    "level": 11.58,
     "strength": 4,
     "sources": [
      "52-week closing low",
      "daily swing low 2026-11-25",
-     "volume shelf",
+     "daily swing low 2026-12-14",
      "weekly swing close 2026-11-20"
     ]
    }
@@ -1395,52 +1497,52 @@
  "APLD": {
   "ticker": "APLD",
   "testing_now": {
-   "level": 11.49,
+   "level": 10.66,
    "strength": 3,
    "sources": [
     "52-week closing low",
     "daily swing low 2026-11-25",
-    "weekly swing close 2026-11-20"
+    "daily swing low 2026-12-16"
    ]
   },
-  "last_close": 13.05,
-  "last_date": "2026-12-09",
-  "atr14": 1.72,
-  "vol_annual": 0.891,
+  "last_close": 11.58,
+  "last_date": "2026-12-23",
+  "atr14": 1.17,
+  "vol_annual": 1.002,
   "weekly_sd_usd": 1.61,
-  "ma40w": 21.88,
+  "ma40w": 20.84,
   "high_52w": 31.2,
-  "low_52w_close": 11.49,
+  "low_52w_close": 10.66,
   "fwd_pe_now": null,
   "zone1": {
-   "level": 10.63,
-   "top": 11.49,
-   "bottom": 9.77,
+   "level": 9.17,
+   "top": 9.75,
+   "bottom": 8.58,
    "strength": 0,
    "sources": [
     "volatility band (no structural support)"
    ],
-   "pct_from_last": -18.5,
-   "pct_from_high": -65.9,
+   "pct_from_last": -20.8,
+   "pct_from_high": -70.6,
    "fwd_pe": null,
-   "p_touch_13w": 0.77
+   "p_touch_13w": 0.74
   },
   "zone2": {
-   "level": 7.41,
-   "top": 8.26,
-   "bottom": 6.55,
+   "level": 5.95,
+   "top": 6.53,
+   "bottom": 5.36,
    "strength": 0,
    "sources": [
     "volatility band (no structural support)"
    ],
-   "pct_from_last": -43.3,
-   "pct_from_high": -76.3,
+   "pct_from_last": -48.6,
+   "pct_from_high": -80.9,
    "fwd_pe": null,
-   "p_touch_13w": 0.34
+   "p_touch_13w": 0.3
   },
   "ceiling": {
    "level": 16.24,
-   "pct_from_last": 24.4,
+   "pct_from_last": 40.2,
    "sources": [
     "daily swing high 2026-11-19",
     "daily swing high 2026-12-03"
@@ -1449,11 +1551,18 @@
   "all_levels_below": [
    {
     "level": 11.49,
+    "strength": 1,
+    "sources": [
+     "weekly swing close 2026-11-20"
+    ]
+   },
+   {
+    "level": 10.66,
     "strength": 3,
     "sources": [
      "52-week closing low",
      "daily swing low 2026-11-25",
-     "weekly swing close 2026-11-20"
+     "daily swing low 2026-12-16"
     ]
    }
   ]
@@ -1461,59 +1570,58 @@
  "SOFI": {
   "ticker": "SOFI",
   "testing_now": {
-   "level": 12.96,
+   "level": 13.1,
    "strength": 1,
    "sources": [
     "volume shelf"
    ]
   },
-  "last_close": 13.33,
-  "last_date": "2026-12-09",
-  "atr14": 0.67,
-  "vol_annual": 0.539,
-  "weekly_sd_usd": 1.0,
-  "ma40w": 15.87,
+  "last_close": 13.31,
+  "last_date": "2026-12-23",
+  "atr14": 0.56,
+  "vol_annual": 0.514,
+  "weekly_sd_usd": 0.95,
+  "ma40w": 15.55,
   "high_52w": 18.91,
   "low_52w_close": 12.48,
   "fwd_pe_now": null,
   "zone1": {
    "level": 12.48,
-   "top": 12.82,
-   "bottom": 12.14,
-   "strength": 3,
+   "top": 12.76,
+   "bottom": 12.2,
+   "strength": 2,
    "sources": [
     "52-week closing low",
-    "daily swing low 2026-11-25",
     "weekly swing close 2026-11-20"
    ],
-   "pct_from_last": -6.4,
+   "pct_from_last": -6.2,
    "pct_from_high": -34.0,
    "fwd_pe": null,
-   "p_touch_13w": 0.85
+   "p_touch_13w": 0.84
   },
   "zone2": {
-   "level": 10.49,
-   "top": 10.82,
-   "bottom": 10.15,
+   "level": 10.58,
+   "top": 10.86,
+   "bottom": 10.3,
    "strength": 0,
    "sources": [
     "volatility band (no structural support)"
    ],
-   "pct_from_last": -21.3,
-   "pct_from_high": -44.5,
+   "pct_from_last": -20.5,
+   "pct_from_high": -44.0,
    "fwd_pe": null,
-   "p_touch_13w": 0.45
+   "p_touch_13w": 0.44
   },
   "ceiling": {
-   "level": 14.09,
-   "pct_from_last": 5.7,
+   "level": 13.52,
+   "pct_from_last": 1.6,
    "sources": [
-    "daily swing high 2026-12-01"
+    "daily swing high 2026-12-10"
    ]
   },
   "all_levels_below": [
    {
-    "level": 12.96,
+    "level": 13.1,
     "strength": 1,
     "sources": [
      "volume shelf"
@@ -1521,11 +1629,18 @@
    },
    {
     "level": 12.48,
-    "strength": 3,
+    "strength": 2,
     "sources": [
      "52-week closing low",
-     "daily swing low 2026-11-25",
      "weekly swing close 2026-11-20"
+    ]
+   },
+   {
+    "level": 11.82,
+    "strength": 2,
+    "sources": [
+     "daily swing low 2026-11-25",
+     "daily swing low 2026-12-16"
     ]
    }
   ]
@@ -1533,86 +1648,86 @@
  "V": {
   "ticker": "V",
   "testing_now": null,
-  "last_close": 439.72,
-  "last_date": "2026-12-09",
-  "atr14": 8.41,
-  "vol_annual": 0.21,
-  "weekly_sd_usd": 12.83,
-  "ma40w": 355.59,
+  "last_close": 440.76,
+  "last_date": "2026-12-23",
+  "atr14": 7.32,
+  "vol_annual": 0.209,
+  "weekly_sd_usd": 12.77,
+  "ma40w": 358.36,
   "high_52w": 442.23,
   "low_52w_close": 295.52,
   "fwd_pe_now": 30.2,
   "zone1": {
-   "level": 425.82,
-   "top": 430.03,
-   "bottom": 421.61,
-   "strength": 2,
+   "level": 423.37,
+   "top": 427.03,
+   "bottom": 419.71,
+   "strength": 3,
    "sources": [
     "daily swing low 2026-12-03",
     "volume shelf"
    ],
-   "pct_from_last": -3.2,
-   "pct_from_high": -3.7,
-   "fwd_pe": 29.2,
-   "p_touch_13w": 0.79
+   "pct_from_last": -3.9,
+   "pct_from_high": -4.3,
+   "fwd_pe": 29.1,
+   "p_touch_13w": 0.72
   },
   "zone2": {
-   "level": 400.74,
-   "top": 404.95,
-   "bottom": 396.53,
-   "strength": 3,
+   "level": 404.87,
+   "top": 408.53,
+   "bottom": 401.21,
+   "strength": 2,
    "sources": [
-    "daily swing low 2026-10-28",
-    "daily swing low 2026-11-19",
+    "volume shelf",
     "weekly swing close 2026-11-20"
    ],
-   "pct_from_last": -8.9,
-   "pct_from_high": -9.4,
-   "fwd_pe": 27.5,
-   "p_touch_13w": 0.41
+   "pct_from_last": -8.1,
+   "pct_from_high": -8.4,
+   "fwd_pe": 27.8,
+   "p_touch_13w": 0.44
   },
   "ceiling": {
-   "level": 442.23,
-   "pct_from_last": 0.6,
+   "level": 441.85,
+   "pct_from_last": 0.2,
    "sources": [
-    "daily swing high 2026-11-05"
+    "daily swing high 2026-11-05",
+    "daily swing high 2026-12-09"
    ]
   },
   "all_levels_below": [
    {
-    "level": 425.82,
-    "strength": 2,
+    "level": 423.37,
+    "strength": 3,
     "sources": [
      "daily swing low 2026-12-03",
      "volume shelf"
     ]
    },
    {
-    "level": 416.3,
+    "level": 412.65,
     "strength": 2,
     "sources": [
      "daily swing low 2026-11-06",
-     "volume shelf"
+     "daily swing low 2026-12-16"
     ]
    },
    {
-    "level": 403.03,
-    "strength": 1,
+    "level": 404.87,
+    "strength": 2,
     "sources": [
-     "volume shelf"
-    ]
-   },
-   {
-    "level": 400.74,
-    "strength": 3,
-    "sources": [
-     "daily swing low 2026-10-28",
-     "daily swing low 2026-11-19",
+     "volume shelf",
      "weekly swing close 2026-11-20"
     ]
    },
    {
-    "level": 358.12,
+    "level": 397.37,
+    "strength": 2,
+    "sources": [
+     "daily swing low 2026-10-28",
+     "daily swing low 2026-11-19"
+    ]
+   },
+   {
+    "level": 359.51,
     "strength": 2,
     "sources": [
      "40-week average",
@@ -1620,18 +1735,18 @@
     ]
    },
    {
-    "level": 327.98,
-    "strength": 1,
+    "level": 325.19,
+    "strength": 2,
     "sources": [
-     "weekly swing close 2025-11-21"
+     "weekly swing close 2025-11-21",
+     "weekly swing close 2026-06-12"
     ]
    },
    {
-    "level": 318.24,
-    "strength": 2,
+    "level": 314.08,
+    "strength": 1,
     "sources": [
-     "weekly swing close 2026-02-13",
-     "weekly swing close 2026-06-12"
+     "weekly swing close 2026-02-13"
     ]
    },
    {
